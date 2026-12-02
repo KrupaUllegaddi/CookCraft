@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">CookCraft</string>
+    <string name="title_activity_main">CookCraft</string>
+    <string name="package_name">com.cookcraft.app</string>
+    <string name="custom_url_scheme">com.cookcraft.app</string>
+</resources>

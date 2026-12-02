@@ -1,0 +1,5728 @@
+[
+  {
+    "id": "masala-omelette-toast",
+    "slug": "masala-omelette-toast",
+    "image": null,
+    "title": "Masala Omelette Toast",
+    "category": "Breakfast",
+    "cuisine": "Indian Street",
+    "source": "curated",
+    "description": "Fluffy masala eggs folded over crisp buttered toast.",
+    "cookTimeMinutes": 10,
+    "cookTimeLabel": "10 min",
+    "servings": 1,
+    "xp": 30,
+    "iconSprite": "egg",
+    "equipment": [
+      "single-burner"
+    ],
+    "nutrition": {
+      "kcal": 320,
+      "protein": "16g",
+      "fat": "14g",
+      "carbs": "30g"
+    },
+    "ingredients": [
+      {
+        "key": "egg",
+        "name": "Egg",
+        "qty": 2,
+        "unit": "pcs",
+        "sprite": "egg",
+        "substitutes": []
+      },
+      {
+        "key": "bread",
+        "name": "Bread",
+        "qty": 2,
+        "unit": "slices",
+        "sprite": "bread",
+        "substitutes": []
+      },
+      {
+        "key": "onion",
+        "name": "Onion",
+        "qty": 0.5,
+        "unit": "pcs",
+        "sprite": "onion",
+        "substitutes": []
+      },
+      {
+        "key": "tomato",
+        "name": "Tomato",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "tomato",
+        "substitutes": []
+      },
+      {
+        "key": "chilli",
+        "name": "Green Chilli",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "chilli",
+        "substitutes": []
+      },
+      {
+        "key": "butter",
+        "name": "Butter",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "butter",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Whisk the eggs with chopped onion, tomato, chilli and a pinch of salt.",
+        "timerSeconds": 0
+      },
+      {
+        "text": "Melt butter in a pan and toast the bread until golden on both sides.",
+        "timerSeconds": 90
+      },
+      {
+        "text": "Pour in the eggs, fold once set and slide over the toast.",
+        "timerSeconds": 120
+      }
+    ]
+  },
+  {
+    "id": "aloo-paratha",
+    "slug": "aloo-paratha",
+    "image": null,
+    "title": "Aloo Paratha",
+    "category": "Breakfast",
+    "cuisine": "Punjabi",
+    "source": "curated",
+    "description": "Stuffed potato flatbread griddled with ghee and served hot.",
+    "cookTimeMinutes": 25,
+    "cookTimeLabel": "25 min",
+    "servings": 2,
+    "xp": 45,
+    "iconSprite": "flame",
+    "equipment": [
+      "single-burner",
+      "gas-stove"
+    ],
+    "nutrition": {
+      "kcal": 300,
+      "protein": "8g",
+      "fat": "12g",
+      "carbs": "42g"
+    },
+    "ingredients": [
+      {
+        "key": "flour",
+        "name": "Flour",
+        "qty": 2,
+        "unit": "cups",
+        "sprite": "flour",
+        "substitutes": []
+      },
+      {
+        "key": "potato",
+        "name": "Potato",
+        "qty": 2,
+        "unit": "pcs",
+        "sprite": "potato",
+        "substitutes": []
+      },
+      {
+        "key": "onion",
+        "name": "Onion",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "onion",
+        "substitutes": []
+      },
+      {
+        "key": "chilli",
+        "name": "Green Chilli",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "chilli",
+        "substitutes": []
+      },
+      {
+        "key": "ghee",
+        "name": "Ghee",
+        "qty": 2,
+        "unit": "tbsp",
+        "sprite": "butter",
+        "substitutes": []
+      },
+      {
+        "key": "spices",
+        "name": "Spices & Masala",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "spices",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Knead flour with water and a pinch of salt into a soft dough.",
+        "timerSeconds": 300
+      },
+      {
+        "text": "Mash boiled potatoes with onion, chilli and masala.",
+        "timerSeconds": 180
+      },
+      {
+        "text": "Stuff, roll flat and griddle with ghee until golden spots appear.",
+        "timerSeconds": 240
+      }
+    ]
+  },
+  {
+    "id": "kanda-poha",
+    "slug": "kanda-poha",
+    "image": null,
+    "title": "Kanda Poha",
+    "category": "Breakfast",
+    "cuisine": "Maharashtrian",
+    "source": "curated",
+    "description": "Flattened rice tossed with onion, peanuts and a squeeze of lemon.",
+    "cookTimeMinutes": 15,
+    "cookTimeLabel": "15 min",
+    "servings": 1,
+    "xp": 35,
+    "iconSprite": "rice",
+    "equipment": [
+      "single-burner"
+    ],
+    "nutrition": {
+      "kcal": 280,
+      "protein": "6g",
+      "fat": "9g",
+      "carbs": "42g"
+    },
+    "ingredients": [
+      {
+        "key": "poha",
+        "name": "Poha",
+        "qty": 1.5,
+        "unit": "cups",
+        "sprite": "rice",
+        "substitutes": []
+      },
+      {
+        "key": "onion",
+        "name": "Onion",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "onion",
+        "substitutes": []
+      },
+      {
+        "key": "potato",
+        "name": "Potato",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "potato",
+        "substitutes": []
+      },
+      {
+        "key": "peanuts",
+        "name": "Peanuts",
+        "qty": 2,
+        "unit": "tbsp",
+        "sprite": "peanuts",
+        "substitutes": []
+      },
+      {
+        "key": "lemon",
+        "name": "Lemon",
+        "qty": 0.5,
+        "unit": "pcs",
+        "sprite": "lemon",
+        "substitutes": []
+      },
+      {
+        "key": "spices",
+        "name": "Spices & Masala",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "spices",
+        "substitutes": []
+      },
+      {
+        "key": "oil",
+        "name": "Cooking Oil",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "oil",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Rinse the poha in a sieve until soft, then drain.",
+        "timerSeconds": 60
+      },
+      {
+        "text": "Fry peanuts, onion and potato with turmeric and salt.",
+        "timerSeconds": 240
+      },
+      {
+        "text": "Fold in the poha, cover for two minutes and finish with lemon.",
+        "timerSeconds": 120
+      }
+    ]
+  },
+  {
+    "id": "rava-upma",
+    "slug": "rava-upma",
+    "image": null,
+    "title": "Rava Upma",
+    "category": "Breakfast",
+    "cuisine": "South Indian",
+    "source": "curated",
+    "description": "Savory semolina porridge with mustard, curry leaves and peas.",
+    "cookTimeMinutes": 15,
+    "cookTimeLabel": "15 min",
+    "servings": 1,
+    "xp": 35,
+    "iconSprite": "flour",
+    "equipment": [
+      "single-burner"
+    ],
+    "nutrition": {
+      "kcal": 260,
+      "protein": "6g",
+      "fat": "8g",
+      "carbs": "38g"
+    },
+    "ingredients": [
+      {
+        "key": "sooji",
+        "name": "Sooji",
+        "qty": 1,
+        "unit": "cups",
+        "sprite": "flour",
+        "substitutes": []
+      },
+      {
+        "key": "onion",
+        "name": "Onion",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "onion",
+        "substitutes": []
+      },
+      {
+        "key": "chilli",
+        "name": "Green Chilli",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "chilli",
+        "substitutes": []
+      },
+      {
+        "key": "peas",
+        "name": "Green Peas",
+        "qty": 0.5,
+        "unit": "cups",
+        "sprite": "peas",
+        "substitutes": []
+      },
+      {
+        "key": "mustard",
+        "name": "Mustard Seeds",
+        "qty": 1,
+        "unit": "tsp",
+        "sprite": "spices",
+        "substitutes": []
+      },
+      {
+        "key": "curryleaves",
+        "name": "Curry Leaves",
+        "qty": 1,
+        "unit": "sprig",
+        "sprite": "spices",
+        "substitutes": []
+      },
+      {
+        "key": "oil",
+        "name": "Cooking Oil",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "oil",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Dry roast the sooji until it smells nutty, then set aside.",
+        "timerSeconds": 180
+      },
+      {
+        "text": "Splutter mustard, add onion, chilli, curry leaves and peas.",
+        "timerSeconds": 180
+      },
+      {
+        "text": "Stir in the sooji with hot water until thick and fluffy.",
+        "timerSeconds": 180
+      }
+    ]
+  },
+  {
+    "id": "besan-chilla",
+    "slug": "besan-chilla",
+    "image": null,
+    "title": "Besan Chilla",
+    "category": "Breakfast",
+    "cuisine": "North Indian",
+    "source": "curated",
+    "description": "Crisp gram-flour pancakes packed with onion and tomato.",
+    "cookTimeMinutes": 15,
+    "cookTimeLabel": "15 min",
+    "servings": 1,
+    "xp": 35,
+    "iconSprite": "flour",
+    "equipment": [
+      "single-burner"
+    ],
+    "nutrition": {
+      "kcal": 250,
+      "protein": "12g",
+      "fat": "10g",
+      "carbs": "26g"
+    },
+    "ingredients": [
+      {
+        "key": "besan",
+        "name": "Besan",
+        "qty": 1,
+        "unit": "cups",
+        "sprite": "flour",
+        "substitutes": []
+      },
+      {
+        "key": "onion",
+        "name": "Onion",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "onion",
+        "substitutes": []
+      },
+      {
+        "key": "tomato",
+        "name": "Tomato",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "tomato",
+        "substitutes": []
+      },
+      {
+        "key": "chilli",
+        "name": "Green Chilli",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "chilli",
+        "substitutes": []
+      },
+      {
+        "key": "oil",
+        "name": "Cooking Oil",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "oil",
+        "substitutes": []
+      },
+      {
+        "key": "spices",
+        "name": "Spices & Masala",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "spices",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Whisk besan with water, salt and masala into a pourable batter.",
+        "timerSeconds": 60
+      },
+      {
+        "text": "Stir in chopped onion, tomato and chilli.",
+        "timerSeconds": 60
+      },
+      {
+        "text": "Spread on a hot pan, drizzle oil and flip until crisp.",
+        "timerSeconds": 180
+      }
+    ]
+  },
+  {
+    "id": "bread-upma",
+    "slug": "bread-upma",
+    "image": null,
+    "title": "Bread Upma",
+    "category": "Breakfast",
+    "cuisine": "Hostel",
+    "source": "curated",
+    "description": "Stale bread rescued into a tangy, spiced skillet breakfast.",
+    "cookTimeMinutes": 12,
+    "cookTimeLabel": "12 min",
+    "servings": 1,
+    "xp": 30,
+    "iconSprite": "bread",
+    "equipment": [
+      "single-burner"
+    ],
+    "nutrition": {
+      "kcal": 240,
+      "protein": "6g",
+      "fat": "9g",
+      "carbs": "34g"
+    },
+    "ingredients": [
+      {
+        "key": "bread",
+        "name": "Bread",
+        "qty": 4,
+        "unit": "slices",
+        "sprite": "bread",
+        "substitutes": []
+      },
+      {
+        "key": "onion",
+        "name": "Onion",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "onion",
+        "substitutes": []
+      },
+      {
+        "key": "tomato",
+        "name": "Tomato",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "tomato",
+        "substitutes": []
+      },
+      {
+        "key": "chilli",
+        "name": "Green Chilli",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "chilli",
+        "substitutes": []
+      },
+      {
+        "key": "mustard",
+        "name": "Mustard Seeds",
+        "qty": 1,
+        "unit": "tsp",
+        "sprite": "spices",
+        "substitutes": []
+      },
+      {
+        "key": "oil",
+        "name": "Cooking Oil",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "oil",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Cube the bread and toast the pieces dry in a pan.",
+        "timerSeconds": 120
+      },
+      {
+        "text": "Splutter mustard, then fry onion, tomato and chilli.",
+        "timerSeconds": 180
+      },
+      {
+        "text": "Toss the bread through, sprinkle water and cover for a minute.",
+        "timerSeconds": 90
+      }
+    ]
+  },
+  {
+    "id": "masala-scrambled-eggs",
+    "slug": "masala-scrambled-eggs",
+    "image": null,
+    "title": "Masala Scrambled Eggs",
+    "category": "Breakfast",
+    "cuisine": "Indian",
+    "source": "curated",
+    "description": "Soft curds of egg with onion, tomato and a hit of green chilli.",
+    "cookTimeMinutes": 8,
+    "cookTimeLabel": "8 min",
+    "servings": 1,
+    "xp": 25,
+    "iconSprite": "egg",
+    "equipment": [
+      "single-burner"
+    ],
+    "nutrition": {
+      "kcal": 220,
+      "protein": "14g",
+      "fat": "16g",
+      "carbs": "6g"
+    },
+    "ingredients": [
+      {
+        "key": "egg",
+        "name": "Egg",
+        "qty": 3,
+        "unit": "pcs",
+        "sprite": "egg",
+        "substitutes": []
+      },
+      {
+        "key": "onion",
+        "name": "Onion",
+        "qty": 0.5,
+        "unit": "pcs",
+        "sprite": "onion",
+        "substitutes": []
+      },
+      {
+        "key": "tomato",
+        "name": "Tomato",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "tomato",
+        "substitutes": []
+      },
+      {
+        "key": "butter",
+        "name": "Butter",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "butter",
+        "substitutes": []
+      },
+      {
+        "key": "chilli",
+        "name": "Green Chilli",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "chilli",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Soften onion and tomato in butter until jammy.",
+        "timerSeconds": 180
+      },
+      {
+        "text": "Pour in beaten eggs and stir slowly over low heat.",
+        "timerSeconds": 120
+      },
+      {
+        "text": "Pull off the heat while still glossy and season.",
+        "timerSeconds": 30
+      }
+    ]
+  },
+  {
+    "id": "overnight-oats",
+    "slug": "overnight-oats",
+    "image": null,
+    "title": "Overnight Oats",
+    "category": "Breakfast",
+    "cuisine": "Hostel",
+    "source": "curated",
+    "description": "No-cook oats soaked in milk with banana and honey.",
+    "cookTimeMinutes": 5,
+    "cookTimeLabel": "5 min",
+    "servings": 1,
+    "xp": 25,
+    "iconSprite": "rice",
+    "equipment": [
+      "no-cook"
+    ],
+    "nutrition": {
+      "kcal": 340,
+      "protein": "12g",
+      "fat": "9g",
+      "carbs": "52g"
+    },
+    "ingredients": [
+      {
+        "key": "oats",
+        "name": "Oats",
+        "qty": 0.5,
+        "unit": "cups",
+        "sprite": "rice",
+        "substitutes": []
+      },
+      {
+        "key": "milk",
+        "name": "Milk",
+        "qty": 200,
+        "unit": "ml",
+        "sprite": "milk",
+        "substitutes": []
+      },
+      {
+        "key": "banana",
+        "name": "Banana",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "lemon",
+        "substitutes": []
+      },
+      {
+        "key": "honey",
+        "name": "Honey",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "sugar",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Stir oats and milk together in a jar.",
+        "timerSeconds": 0
+      },
+      {
+        "text": "Sweeten with honey and add sliced banana.",
+        "timerSeconds": 0
+      },
+      {
+        "text": "Chill overnight, or for at least two hours.",
+        "timerSeconds": 0
+      }
+    ]
+  },
+  {
+    "id": "french-toast",
+    "slug": "french-toast",
+    "image": null,
+    "title": "Cardamom French Toast",
+    "category": "Breakfast",
+    "cuisine": "Cafe",
+    "source": "curated",
+    "description": "Milk-soaked bread pan-fried in butter with a whisper of cardamom.",
+    "cookTimeMinutes": 10,
+    "cookTimeLabel": "10 min",
+    "servings": 1,
+    "xp": 30,
+    "iconSprite": "bread",
+    "equipment": [
+      "single-burner"
+    ],
+    "nutrition": {
+      "kcal": 330,
+      "protein": "12g",
+      "fat": "15g",
+      "carbs": "36g"
+    },
+    "ingredients": [
+      {
+        "key": "bread",
+        "name": "Bread",
+        "qty": 2,
+        "unit": "slices",
+        "sprite": "bread",
+        "substitutes": []
+      },
+      {
+        "key": "egg",
+        "name": "Egg",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "egg",
+        "substitutes": []
+      },
+      {
+        "key": "milk",
+        "name": "Milk",
+        "qty": 100,
+        "unit": "ml",
+        "sprite": "milk",
+        "substitutes": []
+      },
+      {
+        "key": "sugar",
+        "name": "Sugar",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "sugar",
+        "substitutes": []
+      },
+      {
+        "key": "butter",
+        "name": "Butter",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "butter",
+        "substitutes": []
+      },
+      {
+        "key": "cardamom",
+        "name": "Cardamom",
+        "qty": 1,
+        "unit": "pinch",
+        "sprite": "cardamom",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Beat egg, milk, sugar and cardamom in a shallow dish.",
+        "timerSeconds": 60
+      },
+      {
+        "text": "Soak each slice for a few seconds per side.",
+        "timerSeconds": 30
+      },
+      {
+        "text": "Fry in butter until deep golden and serve warm.",
+        "timerSeconds": 180
+      }
+    ]
+  },
+  {
+    "id": "peanut-banana-toast",
+    "slug": "peanut-banana-toast",
+    "image": null,
+    "title": "Peanut Butter Banana Toast",
+    "category": "Breakfast",
+    "cuisine": "Hostel",
+    "source": "curated",
+    "description": "Crushed peanuts and banana on toast — five minutes, no stove.",
+    "cookTimeMinutes": 5,
+    "cookTimeLabel": "5 min",
+    "servings": 1,
+    "xp": 25,
+    "iconSprite": "bread",
+    "equipment": [
+      "no-cook"
+    ],
+    "nutrition": {
+      "kcal": 300,
+      "protein": "10g",
+      "fat": "12g",
+      "carbs": "38g"
+    },
+    "ingredients": [
+      {
+        "key": "bread",
+        "name": "Bread",
+        "qty": 2,
+        "unit": "slices",
+        "sprite": "bread",
+        "substitutes": []
+      },
+      {
+        "key": "peanuts",
+        "name": "Peanuts",
+        "qty": 2,
+        "unit": "tbsp",
+        "sprite": "peanuts",
+        "substitutes": []
+      },
+      {
+        "key": "banana",
+        "name": "Banana",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "lemon",
+        "substitutes": []
+      },
+      {
+        "key": "honey",
+        "name": "Honey",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "sugar",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Crush the peanuts with a spoon until spreadable.",
+        "timerSeconds": 0
+      },
+      {
+        "text": "Spread on toast and layer banana slices on top.",
+        "timerSeconds": 0
+      },
+      {
+        "text": "Finish with a drizzle of honey.",
+        "timerSeconds": 0
+      }
+    ]
+  },
+  {
+    "id": "egg-bhurji-pav",
+    "slug": "egg-bhurji-pav",
+    "image": null,
+    "title": "Egg Bhurji Pav",
+    "category": "Breakfast",
+    "cuisine": "Mumbai",
+    "source": "curated",
+    "description": "Spiced scrambled eggs scooped up with buttered pav.",
+    "cookTimeMinutes": 12,
+    "cookTimeLabel": "12 min",
+    "servings": 1,
+    "xp": 35,
+    "iconSprite": "egg",
+    "equipment": [
+      "single-burner"
+    ],
+    "nutrition": {
+      "kcal": 380,
+      "protein": "18g",
+      "fat": "18g",
+      "carbs": "38g"
+    },
+    "ingredients": [
+      {
+        "key": "egg",
+        "name": "Egg",
+        "qty": 3,
+        "unit": "pcs",
+        "sprite": "egg",
+        "substitutes": []
+      },
+      {
+        "key": "onion",
+        "name": "Onion",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "onion",
+        "substitutes": []
+      },
+      {
+        "key": "tomato",
+        "name": "Tomato",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "tomato",
+        "substitutes": []
+      },
+      {
+        "key": "bread",
+        "name": "Bread",
+        "qty": 2,
+        "unit": "slices",
+        "sprite": "bread",
+        "substitutes": []
+      },
+      {
+        "key": "butter",
+        "name": "Butter",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "butter",
+        "substitutes": []
+      },
+      {
+        "key": "spices",
+        "name": "Spices & Masala",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "spices",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Fry onion and tomato with masala until soft.",
+        "timerSeconds": 180
+      },
+      {
+        "text": "Add beaten eggs and scramble until just set.",
+        "timerSeconds": 120
+      },
+      {
+        "text": "Butter the pav and serve alongside.",
+        "timerSeconds": 60
+      }
+    ]
+  },
+  {
+    "id": "maggi-masala",
+    "slug": "maggi-masala",
+    "image": null,
+    "title": "Masala Maggi",
+    "category": "Hostel Quick",
+    "cuisine": "Hostel",
+    "source": "curated",
+    "description": "The 2 AM classic, upgraded with onion, tomato and extra masala.",
+    "cookTimeMinutes": 10,
+    "cookTimeLabel": "10 min",
+    "servings": 1,
+    "xp": 30,
+    "iconSprite": "noodles",
+    "equipment": [
+      "kettle",
+      "single-burner"
+    ],
+    "nutrition": {
+      "kcal": 380,
+      "protein": "9g",
+      "fat": "15g",
+      "carbs": "52g"
+    },
+    "ingredients": [
+      {
+        "key": "noodles",
+        "name": "Noodles",
+        "qty": 1,
+        "unit": "packs",
+        "sprite": "noodles",
+        "substitutes": []
+      },
+      {
+        "key": "onion",
+        "name": "Onion",
+        "qty": 0.5,
+        "unit": "pcs",
+        "sprite": "onion",
+        "substitutes": []
+      },
+      {
+        "key": "tomato",
+        "name": "Tomato",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "tomato",
+        "substitutes": []
+      },
+      {
+        "key": "spices",
+        "name": "Spices & Masala",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "spices",
+        "substitutes": []
+      },
+      {
+        "key": "oil",
+        "name": "Cooking Oil",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "oil",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Soften onion and tomato in a little oil.",
+        "timerSeconds": 120
+      },
+      {
+        "text": "Add water, noodles and the tastemaker.",
+        "timerSeconds": 60
+      },
+      {
+        "text": "Simmer until the water is almost gone.",
+        "timerSeconds": 180
+      }
+    ]
+  },
+  {
+    "id": "cheese-maggi",
+    "slug": "cheese-maggi",
+    "image": null,
+    "title": "Cheese Burst Maggi",
+    "category": "Hostel Quick",
+    "cuisine": "Hostel",
+    "source": "curated",
+    "description": "Maggi finished with butter and a blanket of melting cheese.",
+    "cookTimeMinutes": 8,
+    "cookTimeLabel": "8 min",
+    "servings": 1,
+    "xp": 30,
+    "iconSprite": "noodles",
+    "equipment": [
+      "kettle",
+      "single-burner"
+    ],
+    "nutrition": {
+      "kcal": 430,
+      "protein": "14g",
+      "fat": "20g",
+      "carbs": "50g"
+    },
+    "ingredients": [
+      {
+        "key": "noodles",
+        "name": "Noodles",
+        "qty": 1,
+        "unit": "packs",
+        "sprite": "noodles",
+        "substitutes": []
+      },
+      {
+        "key": "cheese",
+        "name": "Cheese",
+        "qty": 2,
+        "unit": "slices",
+        "sprite": "cheese",
+        "substitutes": []
+      },
+      {
+        "key": "butter",
+        "name": "Butter",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "butter",
+        "substitutes": []
+      },
+      {
+        "key": "spices",
+        "name": "Spices & Masala",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "spices",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Boil the noodles with the tastemaker until tender.",
+        "timerSeconds": 180
+      },
+      {
+        "text": "Stir in butter off the heat.",
+        "timerSeconds": 30
+      },
+      {
+        "text": "Lay cheese over the top and cover until it melts.",
+        "timerSeconds": 60
+      }
+    ]
+  },
+  {
+    "id": "kettle-pasta",
+    "slug": "kettle-pasta",
+    "image": null,
+    "title": "Kettle Tomato Pasta",
+    "category": "Hostel Quick",
+    "cuisine": "Hostel",
+    "source": "curated",
+    "description": "One kettle, one pan, a tomato pasta that tastes like more effort.",
+    "cookTimeMinutes": 15,
+    "cookTimeLabel": "15 min",
+    "servings": 1,
+    "xp": 40,
+    "iconSprite": "noodles",
+    "equipment": [
+      "kettle",
+      "single-burner"
+    ],
+    "nutrition": {
+      "kcal": 360,
+      "protein": "14g",
+      "fat": "12g",
+      "carbs": "48g"
+    },
+    "ingredients": [
+      {
+        "key": "pasta",
+        "name": "Pasta",
+        "qty": 1,
+        "unit": "cups",
+        "sprite": "noodles",
+        "substitutes": []
+      },
+      {
+        "key": "tomato",
+        "name": "Tomato",
+        "qty": 2,
+        "unit": "pcs",
+        "sprite": "tomato",
+        "substitutes": []
+      },
+      {
+        "key": "onion",
+        "name": "Onion",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "onion",
+        "substitutes": []
+      },
+      {
+        "key": "cheese",
+        "name": "Cheese",
+        "qty": 1,
+        "unit": "slices",
+        "sprite": "cheese",
+        "substitutes": []
+      },
+      {
+        "key": "oil",
+        "name": "Cooking Oil",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "oil",
+        "substitutes": []
+      },
+      {
+        "key": "spices",
+        "name": "Spices & Masala",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "spices",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Boil pasta in salted water until al dente.",
+        "timerSeconds": 480
+      },
+      {
+        "text": "Cook onion and tomato down into a rough sauce.",
+        "timerSeconds": 300
+      },
+      {
+        "text": "Toss pasta through the sauce and finish with cheese.",
+        "timerSeconds": 60
+      }
+    ]
+  },
+  {
+    "id": "peanut-noodles",
+    "slug": "peanut-noodles",
+    "image": null,
+    "title": "Peanut Butter Noodles",
+    "category": "Hostel Quick",
+    "cuisine": "Pan-Asian",
+    "source": "curated",
+    "description": "Slippery noodles in a salty-sweet peanut sauce.",
+    "cookTimeMinutes": 12,
+    "cookTimeLabel": "12 min",
+    "servings": 1,
+    "xp": 35,
+    "iconSprite": "noodles",
+    "equipment": [
+      "kettle",
+      "single-burner"
+    ],
+    "nutrition": {
+      "kcal": 420,
+      "protein": "14g",
+      "fat": "18g",
+      "carbs": "50g"
+    },
+    "ingredients": [
+      {
+        "key": "noodles",
+        "name": "Noodles",
+        "qty": 1,
+        "unit": "packs",
+        "sprite": "noodles",
+        "substitutes": []
+      },
+      {
+        "key": "peanuts",
+        "name": "Peanuts",
+        "qty": 2,
+        "unit": "tbsp",
+        "sprite": "peanuts",
+        "substitutes": []
+      },
+      {
+        "key": "soysauce",
+        "name": "Soy Sauce",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "soysauce",
+        "substitutes": []
+      },
+      {
+        "key": "garlic",
+        "name": "Garlic",
+        "qty": 2,
+        "unit": "cloves",
+        "sprite": "garlic",
+        "substitutes": []
+      },
+      {
+        "key": "chilli",
+        "name": "Green Chilli",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "chilli",
+        "substitutes": []
+      },
+      {
+        "key": "honey",
+        "name": "Honey",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "sugar",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Boil the noodles and reserve a splash of the water.",
+        "timerSeconds": 240
+      },
+      {
+        "text": "Whisk crushed peanuts, soy, honey, garlic and chilli.",
+        "timerSeconds": 60
+      },
+      {
+        "text": "Toss everything with the noodle water until glossy.",
+        "timerSeconds": 60
+      }
+    ]
+  },
+  {
+    "id": "curd-rice-bowl",
+    "slug": "curd-rice-bowl",
+    "image": null,
+    "title": "Curd Rice Bowl",
+    "category": "Hostel Quick",
+    "cuisine": "South Indian",
+    "source": "curated",
+    "description": "Cooling curd rice with a mustard and curry-leaf tempering.",
+    "cookTimeMinutes": 10,
+    "cookTimeLabel": "10 min",
+    "servings": 1,
+    "xp": 30,
+    "iconSprite": "rice",
+    "equipment": [
+      "single-burner",
+      "kettle"
+    ],
+    "nutrition": {
+      "kcal": 290,
+      "protein": "9g",
+      "fat": "8g",
+      "carbs": "44g"
+    },
+    "ingredients": [
+      {
+        "key": "rice",
+        "name": "Rice",
+        "qty": 1,
+        "unit": "cups",
+        "sprite": "rice",
+        "substitutes": []
+      },
+      {
+        "key": "curd",
+        "name": "Curd",
+        "qty": 1,
+        "unit": "cups",
+        "sprite": "curd",
+        "substitutes": []
+      },
+      {
+        "key": "mustard",
+        "name": "Mustard Seeds",
+        "qty": 1,
+        "unit": "tsp",
+        "sprite": "spices",
+        "substitutes": []
+      },
+      {
+        "key": "curryleaves",
+        "name": "Curry Leaves",
+        "qty": 1,
+        "unit": "sprig",
+        "sprite": "spices",
+        "substitutes": []
+      },
+      {
+        "key": "oil",
+        "name": "Cooking Oil",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "oil",
+        "substitutes": []
+      },
+      {
+        "key": "spices",
+        "name": "Spices & Masala",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "spices",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Cook the rice soft and let it cool slightly.",
+        "timerSeconds": 600
+      },
+      {
+        "text": "Fold through the curd and a pinch of salt.",
+        "timerSeconds": 60
+      },
+      {
+        "text": "Temper mustard and curry leaves in oil and pour over.",
+        "timerSeconds": 90
+      }
+    ]
+  },
+  {
+    "id": "lemon-rice",
+    "slug": "lemon-rice",
+    "image": null,
+    "title": "Lemon Rice",
+    "category": "Hostel Quick",
+    "cuisine": "South Indian",
+    "source": "curated",
+    "description": "Bright turmeric rice with peanuts and fresh lemon.",
+    "cookTimeMinutes": 12,
+    "cookTimeLabel": "12 min",
+    "servings": 1,
+    "xp": 35,
+    "iconSprite": "rice",
+    "equipment": [
+      "single-burner"
+    ],
+    "nutrition": {
+      "kcal": 310,
+      "protein": "6g",
+      "fat": "10g",
+      "carbs": "48g"
+    },
+    "ingredients": [
+      {
+        "key": "rice",
+        "name": "Rice",
+        "qty": 1,
+        "unit": "cups",
+        "sprite": "rice",
+        "substitutes": []
+      },
+      {
+        "key": "lemon",
+        "name": "Lemon",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "lemon",
+        "substitutes": []
+      },
+      {
+        "key": "peanuts",
+        "name": "Peanuts",
+        "qty": 2,
+        "unit": "tbsp",
+        "sprite": "peanuts",
+        "substitutes": []
+      },
+      {
+        "key": "mustard",
+        "name": "Mustard Seeds",
+        "qty": 1,
+        "unit": "tsp",
+        "sprite": "spices",
+        "substitutes": []
+      },
+      {
+        "key": "curryleaves",
+        "name": "Curry Leaves",
+        "qty": 1,
+        "unit": "sprig",
+        "sprite": "spices",
+        "substitutes": []
+      },
+      {
+        "key": "oil",
+        "name": "Cooking Oil",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "oil",
+        "substitutes": []
+      },
+      {
+        "key": "spices",
+        "name": "Spices & Masala",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "spices",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Cook rice and spread it out to cool.",
+        "timerSeconds": 600
+      },
+      {
+        "text": "Fry peanuts, mustard and curry leaves in oil.",
+        "timerSeconds": 120
+      },
+      {
+        "text": "Toss the rice with turmeric and lemon juice.",
+        "timerSeconds": 60
+      }
+    ]
+  },
+  {
+    "id": "tomato-rice",
+    "slug": "tomato-rice",
+    "image": null,
+    "title": "Tomato Rice",
+    "category": "Hostel Quick",
+    "cuisine": "South Indian",
+    "source": "curated",
+    "description": "Tangy one-pot rice cooked down with tomatoes and onion.",
+    "cookTimeMinutes": 15,
+    "cookTimeLabel": "15 min",
+    "servings": 1,
+    "xp": 40,
+    "iconSprite": "rice",
+    "equipment": [
+      "single-burner"
+    ],
+    "nutrition": {
+      "kcal": 320,
+      "protein": "7g",
+      "fat": "9g",
+      "carbs": "50g"
+    },
+    "ingredients": [
+      {
+        "key": "rice",
+        "name": "Rice",
+        "qty": 1,
+        "unit": "cups",
+        "sprite": "rice",
+        "substitutes": []
+      },
+      {
+        "key": "tomato",
+        "name": "Tomato",
+        "qty": 2,
+        "unit": "pcs",
+        "sprite": "tomato",
+        "substitutes": []
+      },
+      {
+        "key": "onion",
+        "name": "Onion",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "onion",
+        "substitutes": []
+      },
+      {
+        "key": "spices",
+        "name": "Spices & Masala",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "spices",
+        "substitutes": []
+      },
+      {
+        "key": "oil",
+        "name": "Cooking Oil",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "oil",
+        "substitutes": []
+      },
+      {
+        "key": "curryleaves",
+        "name": "Curry Leaves",
+        "qty": 1,
+        "unit": "sprig",
+        "sprite": "spices",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Fry onion, curry leaves and masala until fragrant.",
+        "timerSeconds": 180
+      },
+      {
+        "text": "Add chopped tomatoes and cook until pulpy.",
+        "timerSeconds": 300
+      },
+      {
+        "text": "Stir in rice and water, then cover until absorbed.",
+        "timerSeconds": 720
+      }
+    ]
+  },
+  {
+    "id": "moong-khichdi",
+    "slug": "moong-khichdi",
+    "image": null,
+    "title": "Moong Khichdi",
+    "category": "Hostel Quick",
+    "cuisine": "Indian",
+    "source": "curated",
+    "description": "The gentlest dinner there is: rice and moong dal, one pot.",
+    "cookTimeMinutes": 20,
+    "cookTimeLabel": "20 min",
+    "servings": 1,
+    "xp": 40,
+    "iconSprite": "rice",
+    "equipment": [
+      "single-burner"
+    ],
+    "nutrition": {
+      "kcal": 330,
+      "protein": "12g",
+      "fat": "8g",
+      "carbs": "52g"
+    },
+    "ingredients": [
+      {
+        "key": "rice",
+        "name": "Rice",
+        "qty": 0.5,
+        "unit": "cups",
+        "sprite": "rice",
+        "substitutes": []
+      },
+      {
+        "key": "moong",
+        "name": "Moong Dal",
+        "qty": 0.5,
+        "unit": "cups",
+        "sprite": "dal",
+        "substitutes": []
+      },
+      {
+        "key": "ghee",
+        "name": "Ghee",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "butter",
+        "substitutes": []
+      },
+      {
+        "key": "spices",
+        "name": "Spices & Masala",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "spices",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Rinse rice and moong together until the water runs clear.",
+        "timerSeconds": 60
+      },
+      {
+        "text": "Saute with spices in ghee for a minute.",
+        "timerSeconds": 60
+      },
+      {
+        "text": "Add water and simmer until soft and porridge-like.",
+        "timerSeconds": 900
+      }
+    ]
+  },
+  {
+    "id": "aloo-chaat",
+    "slug": "aloo-chaat",
+    "image": null,
+    "title": "Aloo Chaat",
+    "category": "Hostel Quick",
+    "cuisine": "Delhi Street",
+    "source": "curated",
+    "description": "Crisped potato cubes with lemon, chilli and chaat masala.",
+    "cookTimeMinutes": 12,
+    "cookTimeLabel": "12 min",
+    "servings": 1,
+    "xp": 30,
+    "iconSprite": "potato",
+    "equipment": [
+      "single-burner"
+    ],
+    "nutrition": {
+      "kcal": 260,
+      "protein": "5g",
+      "fat": "11g",
+      "carbs": "34g"
+    },
+    "ingredients": [
+      {
+        "key": "potato",
+        "name": "Potato",
+        "qty": 2,
+        "unit": "pcs",
+        "sprite": "potato",
+        "substitutes": []
+      },
+      {
+        "key": "lemon",
+        "name": "Lemon",
+        "qty": 0.5,
+        "unit": "pcs",
+        "sprite": "lemon",
+        "substitutes": []
+      },
+      {
+        "key": "chilli",
+        "name": "Green Chilli",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "chilli",
+        "substitutes": []
+      },
+      {
+        "key": "spices",
+        "name": "Spices & Masala",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "spices",
+        "substitutes": []
+      },
+      {
+        "key": "oil",
+        "name": "Cooking Oil",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "oil",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Boil and cube the potatoes.",
+        "timerSeconds": 600
+      },
+      {
+        "text": "Pan-fry until the edges are crisp and golden.",
+        "timerSeconds": 300
+      },
+      {
+        "text": "Toss with lemon, chilli and chaat masala.",
+        "timerSeconds": 30
+      }
+    ]
+  },
+  {
+    "id": "bread-pizza",
+    "slug": "bread-pizza",
+    "image": null,
+    "title": "Bread Pizza",
+    "category": "Hostel Quick",
+    "cuisine": "Hostel",
+    "source": "curated",
+    "description": "Toast turned pizza with ketchup, cheese and whatever veg you have.",
+    "cookTimeMinutes": 10,
+    "cookTimeLabel": "10 min",
+    "servings": 1,
+    "xp": 30,
+    "iconSprite": "bread",
+    "equipment": [
+      "single-burner",
+      "microwave"
+    ],
+    "nutrition": {
+      "kcal": 330,
+      "protein": "14g",
+      "fat": "14g",
+      "carbs": "36g"
+    },
+    "ingredients": [
+      {
+        "key": "bread",
+        "name": "Bread",
+        "qty": 2,
+        "unit": "slices",
+        "sprite": "bread",
+        "substitutes": []
+      },
+      {
+        "key": "cheese",
+        "name": "Cheese",
+        "qty": 2,
+        "unit": "slices",
+        "sprite": "cheese",
+        "substitutes": []
+      },
+      {
+        "key": "tomato",
+        "name": "Tomato",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "tomato",
+        "substitutes": []
+      },
+      {
+        "key": "onion",
+        "name": "Onion",
+        "qty": 0.5,
+        "unit": "pcs",
+        "sprite": "onion",
+        "substitutes": []
+      },
+      {
+        "key": "ketchup",
+        "name": "Ketchup",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "soysauce",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Spread ketchup over the bread.",
+        "timerSeconds": 0
+      },
+      {
+        "text": "Top with tomato, onion and grated cheese.",
+        "timerSeconds": 60
+      },
+      {
+        "text": "Cover and cook until the cheese melts.",
+        "timerSeconds": 180
+      }
+    ]
+  },
+  {
+    "id": "garlic-butter-noodles",
+    "slug": "garlic-butter-noodles",
+    "image": null,
+    "title": "Garlic Butter Noodles",
+    "category": "Hostel Quick",
+    "cuisine": "Pan-Asian",
+    "source": "curated",
+    "description": "Three ingredients, ten minutes, far too easy to eat.",
+    "cookTimeMinutes": 10,
+    "cookTimeLabel": "10 min",
+    "servings": 1,
+    "xp": 30,
+    "iconSprite": "noodles",
+    "equipment": [
+      "kettle",
+      "single-burner"
+    ],
+    "nutrition": {
+      "kcal": 390,
+      "protein": "9g",
+      "fat": "16g",
+      "carbs": "50g"
+    },
+    "ingredients": [
+      {
+        "key": "noodles",
+        "name": "Noodles",
+        "qty": 1,
+        "unit": "packs",
+        "sprite": "noodles",
+        "substitutes": []
+      },
+      {
+        "key": "garlic",
+        "name": "Garlic",
+        "qty": 4,
+        "unit": "cloves",
+        "sprite": "garlic",
+        "substitutes": []
+      },
+      {
+        "key": "butter",
+        "name": "Butter",
+        "qty": 2,
+        "unit": "tbsp",
+        "sprite": "butter",
+        "substitutes": []
+      },
+      {
+        "key": "chilli",
+        "name": "Green Chilli",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "chilli",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Boil the noodles until just tender.",
+        "timerSeconds": 240
+      },
+      {
+        "text": "Melt butter and gently fry the sliced garlic.",
+        "timerSeconds": 120
+      },
+      {
+        "text": "Toss noodles through with chilli and season.",
+        "timerSeconds": 60
+      }
+    ]
+  },
+  {
+    "id": "egg-fried-rice",
+    "slug": "egg-fried-rice",
+    "image": null,
+    "title": "Egg Fried Rice",
+    "category": "Hostel Quick",
+    "cuisine": "Indo-Chinese",
+    "source": "curated",
+    "description": "Day-old rice, an egg and soy sauce — the best fridge clear-out.",
+    "cookTimeMinutes": 12,
+    "cookTimeLabel": "12 min",
+    "servings": 1,
+    "xp": 35,
+    "iconSprite": "rice",
+    "equipment": [
+      "single-burner"
+    ],
+    "nutrition": {
+      "kcal": 360,
+      "protein": "13g",
+      "fat": "12g",
+      "carbs": "46g"
+    },
+    "ingredients": [
+      {
+        "key": "rice",
+        "name": "Rice",
+        "qty": 1,
+        "unit": "cups",
+        "sprite": "rice",
+        "substitutes": []
+      },
+      {
+        "key": "egg",
+        "name": "Egg",
+        "qty": 2,
+        "unit": "pcs",
+        "sprite": "egg",
+        "substitutes": []
+      },
+      {
+        "key": "onion",
+        "name": "Onion",
+        "qty": 0.5,
+        "unit": "pcs",
+        "sprite": "onion",
+        "substitutes": []
+      },
+      {
+        "key": "soysauce",
+        "name": "Soy Sauce",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "soysauce",
+        "substitutes": []
+      },
+      {
+        "key": "oil",
+        "name": "Cooking Oil",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "oil",
+        "substitutes": []
+      },
+      {
+        "key": "springonion",
+        "name": "Spring Onion",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "onion",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Scramble the eggs in a hot pan and set aside.",
+        "timerSeconds": 90
+      },
+      {
+        "text": "Fry onion and rice over high heat until it crackles.",
+        "timerSeconds": 240
+      },
+      {
+        "text": "Return the egg, add soy and spring onion.",
+        "timerSeconds": 60
+      }
+    ]
+  },
+  {
+    "id": "rajma-rice",
+    "slug": "rajma-rice",
+    "image": null,
+    "title": "Rajma Rice",
+    "category": "Hostel Quick",
+    "cuisine": "Punjabi",
+    "source": "curated",
+    "description": "Kidney beans simmered into a thick gravy, spooned over rice.",
+    "cookTimeMinutes": 25,
+    "cookTimeLabel": "25 min",
+    "servings": 1,
+    "xp": 45,
+    "iconSprite": "rice",
+    "equipment": [
+      "single-burner"
+    ],
+    "nutrition": {
+      "kcal": 420,
+      "protein": "15g",
+      "fat": "9g",
+      "carbs": "68g"
+    },
+    "ingredients": [
+      {
+        "key": "rajma",
+        "name": "Rajma",
+        "qty": 0.5,
+        "unit": "cups",
+        "sprite": "dal",
+        "substitutes": []
+      },
+      {
+        "key": "rice",
+        "name": "Rice",
+        "qty": 1,
+        "unit": "cups",
+        "sprite": "rice",
+        "substitutes": []
+      },
+      {
+        "key": "onion",
+        "name": "Onion",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "onion",
+        "substitutes": []
+      },
+      {
+        "key": "tomato",
+        "name": "Tomato",
+        "qty": 2,
+        "unit": "pcs",
+        "sprite": "tomato",
+        "substitutes": []
+      },
+      {
+        "key": "spices",
+        "name": "Spices & Masala",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "spices",
+        "substitutes": []
+      },
+      {
+        "key": "oil",
+        "name": "Cooking Oil",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "oil",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Pressure-cook the soaked rajma until soft.",
+        "timerSeconds": 1200
+      },
+      {
+        "text": "Fry onion and tomato with masala into a thick base.",
+        "timerSeconds": 420
+      },
+      {
+        "text": "Add the rajma with its water and simmer.",
+        "timerSeconds": 600
+      }
+    ]
+  },
+  {
+    "id": "paneer-tikka",
+    "slug": "paneer-tikka",
+    "image": null,
+    "title": "Paneer Tikka",
+    "category": "Street & Hostel",
+    "cuisine": "Tandoori",
+    "source": "curated",
+    "description": "Charred paneer cubes in a spiced curd marinade.",
+    "cookTimeMinutes": 20,
+    "cookTimeLabel": "20 min",
+    "servings": 2,
+    "xp": 45,
+    "iconSprite": "paneer",
+    "equipment": [
+      "gas-stove",
+      "single-burner"
+    ],
+    "nutrition": {
+      "kcal": 340,
+      "protein": "22g",
+      "fat": "20g",
+      "carbs": "14g"
+    },
+    "ingredients": [
+      {
+        "key": "paneer",
+        "name": "Paneer",
+        "qty": 200,
+        "unit": "g",
+        "sprite": "paneer",
+        "substitutes": []
+      },
+      {
+        "key": "curd",
+        "name": "Curd",
+        "qty": 0.5,
+        "unit": "cups",
+        "sprite": "curd",
+        "substitutes": []
+      },
+      {
+        "key": "spices",
+        "name": "Spices & Masala",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "spices",
+        "substitutes": []
+      },
+      {
+        "key": "lemon",
+        "name": "Lemon",
+        "qty": 0.5,
+        "unit": "pcs",
+        "sprite": "lemon",
+        "substitutes": []
+      },
+      {
+        "key": "onion",
+        "name": "Onion",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "onion",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Mix curd, masala, lemon and salt into a marinade.",
+        "timerSeconds": 60
+      },
+      {
+        "text": "Coat the paneer and onion and rest for ten minutes.",
+        "timerSeconds": 600
+      },
+      {
+        "text": "Sear on a hot pan until charred at the edges.",
+        "timerSeconds": 480
+      }
+    ]
+  },
+  {
+    "id": "chilli-paneer",
+    "slug": "chilli-paneer",
+    "image": null,
+    "title": "Chilli Paneer",
+    "category": "Street & Hostel",
+    "cuisine": "Indo-Chinese",
+    "source": "curated",
+    "description": "Sticky, spicy paneer with peppers and a soy glaze.",
+    "cookTimeMinutes": 20,
+    "cookTimeLabel": "20 min",
+    "servings": 2,
+    "xp": 45,
+    "iconSprite": "paneer",
+    "equipment": [
+      "single-burner"
+    ],
+    "nutrition": {
+      "kcal": 380,
+      "protein": "22g",
+      "fat": "24g",
+      "carbs": "16g"
+    },
+    "ingredients": [
+      {
+        "key": "paneer",
+        "name": "Paneer",
+        "qty": 200,
+        "unit": "g",
+        "sprite": "paneer",
+        "substitutes": []
+      },
+      {
+        "key": "bellpepper",
+        "name": "Bell Pepper",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "bellpepper",
+        "substitutes": []
+      },
+      {
+        "key": "onion",
+        "name": "Onion",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "onion",
+        "substitutes": []
+      },
+      {
+        "key": "soysauce",
+        "name": "Soy Sauce",
+        "qty": 2,
+        "unit": "tbsp",
+        "sprite": "soysauce",
+        "substitutes": []
+      },
+      {
+        "key": "garlic",
+        "name": "Garlic",
+        "qty": 3,
+        "unit": "cloves",
+        "sprite": "garlic",
+        "substitutes": []
+      },
+      {
+        "key": "oil",
+        "name": "Cooking Oil",
+        "qty": 2,
+        "unit": "tbsp",
+        "sprite": "oil",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Fry paneer cubes until golden and set aside.",
+        "timerSeconds": 240
+      },
+      {
+        "text": "Stir-fry onion, pepper and garlic over high heat.",
+        "timerSeconds": 180
+      },
+      {
+        "text": "Return paneer with soy and toss until glossy.",
+        "timerSeconds": 120
+      }
+    ]
+  },
+  {
+    "id": "veg-manchurian",
+    "slug": "veg-manchurian",
+    "image": null,
+    "title": "Veg Manchurian",
+    "category": "Street & Hostel",
+    "cuisine": "Indo-Chinese",
+    "source": "curated",
+    "description": "Cabbage dumplings in a tangy garlic gravy.",
+    "cookTimeMinutes": 25,
+    "cookTimeLabel": "25 min",
+    "servings": 2,
+    "xp": 50,
+    "iconSprite": "cabbage",
+    "equipment": [
+      "single-burner"
+    ],
+    "nutrition": {
+      "kcal": 300,
+      "protein": "7g",
+      "fat": "14g",
+      "carbs": "36g"
+    },
+    "ingredients": [
+      {
+        "key": "cabbage",
+        "name": "Cabbage",
+        "qty": 2,
+        "unit": "cups",
+        "sprite": "cabbage",
+        "substitutes": []
+      },
+      {
+        "key": "flour",
+        "name": "Flour",
+        "qty": 0.5,
+        "unit": "cups",
+        "sprite": "flour",
+        "substitutes": []
+      },
+      {
+        "key": "garlic",
+        "name": "Garlic",
+        "qty": 4,
+        "unit": "cloves",
+        "sprite": "garlic",
+        "substitutes": []
+      },
+      {
+        "key": "soysauce",
+        "name": "Soy Sauce",
+        "qty": 2,
+        "unit": "tbsp",
+        "sprite": "soysauce",
+        "substitutes": []
+      },
+      {
+        "key": "oil",
+        "name": "Cooking Oil",
+        "qty": 2,
+        "unit": "tbsp",
+        "sprite": "oil",
+        "substitutes": []
+      },
+      {
+        "key": "springonion",
+        "name": "Spring Onion",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "onion",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Shred cabbage, salt it and squeeze out the water.",
+        "timerSeconds": 300
+      },
+      {
+        "text": "Bind with flour, roll into balls and fry until crisp.",
+        "timerSeconds": 480
+      },
+      {
+        "text": "Simmer garlic, soy and a little water, then coat the balls.",
+        "timerSeconds": 300
+      }
+    ]
+  },
+  {
+    "id": "aloo-tikki-chaat",
+    "slug": "aloo-tikki-chaat",
+    "image": null,
+    "title": "Aloo Tikki Chaat",
+    "category": "Street & Hostel",
+    "cuisine": "Delhi Street",
+    "source": "curated",
+    "description": "Crisp potato patties under curd, tamarind and chilli.",
+    "cookTimeMinutes": 20,
+    "cookTimeLabel": "20 min",
+    "servings": 2,
+    "xp": 45,
+    "iconSprite": "potato",
+    "equipment": [
+      "single-burner"
+    ],
+    "nutrition": {
+      "kcal": 320,
+      "protein": "8g",
+      "fat": "14g",
+      "carbs": "40g"
+    },
+    "ingredients": [
+      {
+        "key": "potato",
+        "name": "Potato",
+        "qty": 3,
+        "unit": "pcs",
+        "sprite": "potato",
+        "substitutes": []
+      },
+      {
+        "key": "curd",
+        "name": "Curd",
+        "qty": 0.5,
+        "unit": "cups",
+        "sprite": "curd",
+        "substitutes": []
+      },
+      {
+        "key": "tamarind",
+        "name": "Tamarind",
+        "qty": 2,
+        "unit": "tbsp",
+        "sprite": "spices",
+        "substitutes": []
+      },
+      {
+        "key": "chilli",
+        "name": "Green Chilli",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "chilli",
+        "substitutes": []
+      },
+      {
+        "key": "oil",
+        "name": "Cooking Oil",
+        "qty": 2,
+        "unit": "tbsp",
+        "sprite": "oil",
+        "substitutes": []
+      },
+      {
+        "key": "spices",
+        "name": "Spices & Masala",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "spices",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Mash boiled potato with salt and masala, then shape patties.",
+        "timerSeconds": 300
+      },
+      {
+        "text": "Shallow fry until crisp on both sides.",
+        "timerSeconds": 480
+      },
+      {
+        "text": "Top with curd, tamarind and chilli.",
+        "timerSeconds": 60
+      }
+    ]
+  },
+  {
+    "id": "bhel-puri",
+    "slug": "bhel-puri",
+    "image": null,
+    "title": "Bhel Puri",
+    "category": "Street & Hostel",
+    "cuisine": "Mumbai Street",
+    "source": "curated",
+    "description": "Puffed rice tossed with onion, tomato and tamarind.",
+    "cookTimeMinutes": 8,
+    "cookTimeLabel": "8 min",
+    "servings": 1,
+    "xp": 30,
+    "iconSprite": "rice",
+    "equipment": [
+      "no-cook"
+    ],
+    "nutrition": {
+      "kcal": 220,
+      "protein": "5g",
+      "fat": "7g",
+      "carbs": "34g"
+    },
+    "ingredients": [
+      {
+        "key": "poha",
+        "name": "Poha",
+        "qty": 1,
+        "unit": "cups",
+        "sprite": "rice",
+        "substitutes": []
+      },
+      {
+        "key": "onion",
+        "name": "Onion",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "onion",
+        "substitutes": []
+      },
+      {
+        "key": "tomato",
+        "name": "Tomato",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "tomato",
+        "substitutes": []
+      },
+      {
+        "key": "lemon",
+        "name": "Lemon",
+        "qty": 0.5,
+        "unit": "pcs",
+        "sprite": "lemon",
+        "substitutes": []
+      },
+      {
+        "key": "tamarind",
+        "name": "Tamarind",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "spices",
+        "substitutes": []
+      },
+      {
+        "key": "chilli",
+        "name": "Green Chilli",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "chilli",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Toast the poha dry until it is crisp.",
+        "timerSeconds": 120
+      },
+      {
+        "text": "Chop onion and tomato finely.",
+        "timerSeconds": 0
+      },
+      {
+        "text": "Toss everything with tamarind, lemon and chilli.",
+        "timerSeconds": 30
+      }
+    ]
+  },
+  {
+    "id": "masala-corn",
+    "slug": "masala-corn",
+    "image": null,
+    "title": "Butter Masala Corn",
+    "category": "Street & Hostel",
+    "cuisine": "Street",
+    "source": "curated",
+    "description": "Sweet corn kernels tossed in butter, lemon and chilli.",
+    "cookTimeMinutes": 10,
+    "cookTimeLabel": "10 min",
+    "servings": 1,
+    "xp": 30,
+    "iconSprite": "peas",
+    "equipment": [
+      "kettle",
+      "single-burner"
+    ],
+    "nutrition": {
+      "kcal": 180,
+      "protein": "5g",
+      "fat": "8g",
+      "carbs": "24g"
+    },
+    "ingredients": [
+      {
+        "key": "corn",
+        "name": "Sweet Corn",
+        "qty": 1,
+        "unit": "cups",
+        "sprite": "peas",
+        "substitutes": []
+      },
+      {
+        "key": "butter",
+        "name": "Butter",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "butter",
+        "substitutes": []
+      },
+      {
+        "key": "lemon",
+        "name": "Lemon",
+        "qty": 0.5,
+        "unit": "pcs",
+        "sprite": "lemon",
+        "substitutes": []
+      },
+      {
+        "key": "chilli",
+        "name": "Green Chilli",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "chilli",
+        "substitutes": []
+      },
+      {
+        "key": "spices",
+        "name": "Spices & Masala",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "spices",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Boil the corn until tender.",
+        "timerSeconds": 300
+      },
+      {
+        "text": "Drain and toss with butter while hot.",
+        "timerSeconds": 30
+      },
+      {
+        "text": "Finish with lemon, chilli and masala.",
+        "timerSeconds": 30
+      }
+    ]
+  },
+  {
+    "id": "vada-pav",
+    "slug": "vada-pav",
+    "image": null,
+    "title": "Vada Pav",
+    "category": "Street & Hostel",
+    "cuisine": "Mumbai Street",
+    "source": "curated",
+    "description": "Spiced potato fritter in a soft pav with garlic chutney.",
+    "cookTimeMinutes": 25,
+    "cookTimeLabel": "25 min",
+    "servings": 2,
+    "xp": 50,
+    "iconSprite": "potato",
+    "equipment": [
+      "single-burner"
+    ],
+    "nutrition": {
+      "kcal": 420,
+      "protein": "12g",
+      "fat": "20g",
+      "carbs": "48g"
+    },
+    "ingredients": [
+      {
+        "key": "potato",
+        "name": "Potato",
+        "qty": 3,
+        "unit": "pcs",
+        "sprite": "potato",
+        "substitutes": []
+      },
+      {
+        "key": "besan",
+        "name": "Besan",
+        "qty": 1,
+        "unit": "cups",
+        "sprite": "flour",
+        "substitutes": []
+      },
+      {
+        "key": "bread",
+        "name": "Bread",
+        "qty": 2,
+        "unit": "slices",
+        "sprite": "bread",
+        "substitutes": []
+      },
+      {
+        "key": "garlic",
+        "name": "Garlic",
+        "qty": 3,
+        "unit": "cloves",
+        "sprite": "garlic",
+        "substitutes": []
+      },
+      {
+        "key": "chilli",
+        "name": "Green Chilli",
+        "qty": 2,
+        "unit": "pcs",
+        "sprite": "chilli",
+        "substitutes": []
+      },
+      {
+        "key": "oil",
+        "name": "Cooking Oil",
+        "qty": 3,
+        "unit": "tbsp",
+        "sprite": "oil",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Mash boiled potato with chilli, garlic and salt into balls.",
+        "timerSeconds": 300
+      },
+      {
+        "text": "Dip in besan batter and fry until golden.",
+        "timerSeconds": 480
+      },
+      {
+        "text": "Slit the pav, add chutney and the hot vada.",
+        "timerSeconds": 60
+      }
+    ]
+  },
+  {
+    "id": "pav-bhaji",
+    "slug": "pav-bhaji",
+    "image": null,
+    "title": "Pav Bhaji",
+    "category": "Street & Hostel",
+    "cuisine": "Mumbai Street",
+    "source": "curated",
+    "description": "Buttery mashed vegetables with toasted pav for scooping.",
+    "cookTimeMinutes": 25,
+    "cookTimeLabel": "25 min",
+    "servings": 2,
+    "xp": 50,
+    "iconSprite": "potato",
+    "equipment": [
+      "single-burner",
+      "gas-stove"
+    ],
+    "nutrition": {
+      "kcal": 450,
+      "protein": "12g",
+      "fat": "22g",
+      "carbs": "54g"
+    },
+    "ingredients": [
+      {
+        "key": "potato",
+        "name": "Potato",
+        "qty": 3,
+        "unit": "pcs",
+        "sprite": "potato",
+        "substitutes": []
+      },
+      {
+        "key": "peas",
+        "name": "Green Peas",
+        "qty": 1,
+        "unit": "cups",
+        "sprite": "peas",
+        "substitutes": []
+      },
+      {
+        "key": "tomato",
+        "name": "Tomato",
+        "qty": 2,
+        "unit": "pcs",
+        "sprite": "tomato",
+        "substitutes": []
+      },
+      {
+        "key": "butter",
+        "name": "Butter",
+        "qty": 3,
+        "unit": "tbsp",
+        "sprite": "butter",
+        "substitutes": []
+      },
+      {
+        "key": "bread",
+        "name": "Bread",
+        "qty": 2,
+        "unit": "slices",
+        "sprite": "bread",
+        "substitutes": []
+      },
+      {
+        "key": "spices",
+        "name": "Spices & Masala",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "spices",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Boil and mash potato with peas.",
+        "timerSeconds": 600
+      },
+      {
+        "text": "Cook tomato down in butter with bhaji masala.",
+        "timerSeconds": 420
+      },
+      {
+        "text": "Fold in the mash and simmer, then toast the pav.",
+        "timerSeconds": 300
+      }
+    ]
+  },
+  {
+    "id": "egg-roll",
+    "slug": "egg-roll",
+    "image": null,
+    "title": "Kolkata Egg Roll",
+    "category": "Street & Hostel",
+    "cuisine": "Kolkata Street",
+    "source": "curated",
+    "description": "Egg-coated paratha rolled around onion and chilli.",
+    "cookTimeMinutes": 15,
+    "cookTimeLabel": "15 min",
+    "servings": 1,
+    "xp": 40,
+    "iconSprite": "egg",
+    "equipment": [
+      "single-burner"
+    ],
+    "nutrition": {
+      "kcal": 380,
+      "protein": "16g",
+      "fat": "18g",
+      "carbs": "36g"
+    },
+    "ingredients": [
+      {
+        "key": "flour",
+        "name": "Flour",
+        "qty": 1,
+        "unit": "cups",
+        "sprite": "flour",
+        "substitutes": []
+      },
+      {
+        "key": "egg",
+        "name": "Egg",
+        "qty": 2,
+        "unit": "pcs",
+        "sprite": "egg",
+        "substitutes": []
+      },
+      {
+        "key": "onion",
+        "name": "Onion",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "onion",
+        "substitutes": []
+      },
+      {
+        "key": "chilli",
+        "name": "Green Chilli",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "chilli",
+        "substitutes": []
+      },
+      {
+        "key": "ketchup",
+        "name": "Ketchup",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "soysauce",
+        "substitutes": []
+      },
+      {
+        "key": "oil",
+        "name": "Cooking Oil",
+        "qty": 2,
+        "unit": "tbsp",
+        "sprite": "oil",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Roll the dough thin and cook it on a hot pan.",
+        "timerSeconds": 180
+      },
+      {
+        "text": "Pour beaten egg over the paratha and flip.",
+        "timerSeconds": 120
+      },
+      {
+        "text": "Fill with onion, chilli and ketchup, then roll tight.",
+        "timerSeconds": 60
+      }
+    ]
+  },
+  {
+    "id": "samosa-chaat",
+    "slug": "samosa-chaat",
+    "image": null,
+    "title": "Samosa Chaat",
+    "category": "Street & Hostel",
+    "cuisine": "Delhi Street",
+    "source": "curated",
+    "description": "Crushed samosa drowned in curd, tamarind and chilli.",
+    "cookTimeMinutes": 30,
+    "cookTimeLabel": "30 min",
+    "servings": 2,
+    "xp": 55,
+    "iconSprite": "flame",
+    "equipment": [
+      "single-burner"
+    ],
+    "nutrition": {
+      "kcal": 400,
+      "protein": "10g",
+      "fat": "20g",
+      "carbs": "46g"
+    },
+    "ingredients": [
+      {
+        "key": "flour",
+        "name": "Flour",
+        "qty": 1,
+        "unit": "cups",
+        "sprite": "flour",
+        "substitutes": []
+      },
+      {
+        "key": "potato",
+        "name": "Potato",
+        "qty": 2,
+        "unit": "pcs",
+        "sprite": "potato",
+        "substitutes": []
+      },
+      {
+        "key": "peas",
+        "name": "Green Peas",
+        "qty": 0.5,
+        "unit": "cups",
+        "sprite": "peas",
+        "substitutes": []
+      },
+      {
+        "key": "curd",
+        "name": "Curd",
+        "qty": 0.5,
+        "unit": "cups",
+        "sprite": "curd",
+        "substitutes": []
+      },
+      {
+        "key": "tamarind",
+        "name": "Tamarind",
+        "qty": 2,
+        "unit": "tbsp",
+        "sprite": "spices",
+        "substitutes": []
+      },
+      {
+        "key": "spices",
+        "name": "Spices & Masala",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "spices",
+        "substitutes": []
+      },
+      {
+        "key": "oil",
+        "name": "Cooking Oil",
+        "qty": 3,
+        "unit": "tbsp",
+        "sprite": "oil",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Make a stiff dough and rest it.",
+        "timerSeconds": 600
+      },
+      {
+        "text": "Fill with spiced potato and peas, then fry until crisp.",
+        "timerSeconds": 720
+      },
+      {
+        "text": "Break open and cover with curd and tamarind.",
+        "timerSeconds": 60
+      }
+    ]
+  },
+  {
+    "id": "chole-bhature",
+    "slug": "chole-bhature",
+    "image": null,
+    "title": "Chole Bhature",
+    "category": "Street & Hostel",
+    "cuisine": "Punjabi",
+    "source": "curated",
+    "description": "Slow-cooked chickpeas with puffed fried bread.",
+    "cookTimeMinutes": 35,
+    "cookTimeLabel": "35 min",
+    "servings": 2,
+    "xp": 60,
+    "iconSprite": "chickpea",
+    "equipment": [
+      "gas-stove"
+    ],
+    "nutrition": {
+      "kcal": 520,
+      "protein": "16g",
+      "fat": "24g",
+      "carbs": "62g"
+    },
+    "ingredients": [
+      {
+        "key": "chickpea",
+        "name": "Chickpea",
+        "qty": 1,
+        "unit": "cups",
+        "sprite": "chickpea",
+        "substitutes": []
+      },
+      {
+        "key": "flour",
+        "name": "Flour",
+        "qty": 2,
+        "unit": "cups",
+        "sprite": "flour",
+        "substitutes": []
+      },
+      {
+        "key": "onion",
+        "name": "Onion",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "onion",
+        "substitutes": []
+      },
+      {
+        "key": "tomato",
+        "name": "Tomato",
+        "qty": 2,
+        "unit": "pcs",
+        "sprite": "tomato",
+        "substitutes": []
+      },
+      {
+        "key": "spices",
+        "name": "Spices & Masala",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "spices",
+        "substitutes": []
+      },
+      {
+        "key": "oil",
+        "name": "Cooking Oil",
+        "qty": 3,
+        "unit": "tbsp",
+        "sprite": "oil",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Boil the chickpeas until completely soft.",
+        "timerSeconds": 1500
+      },
+      {
+        "text": "Simmer with onion, tomato and chole masala.",
+        "timerSeconds": 900
+      },
+      {
+        "text": "Roll the dough and deep fry until it puffs.",
+        "timerSeconds": 300
+      }
+    ]
+  },
+  {
+    "id": "steamed-momos",
+    "slug": "steamed-momos",
+    "image": null,
+    "title": "Steamed Veg Momos",
+    "category": "Street & Hostel",
+    "cuisine": "Tibetan",
+    "source": "curated",
+    "description": "Thin-skinned dumplings packed with cabbage and garlic.",
+    "cookTimeMinutes": 30,
+    "cookTimeLabel": "30 min",
+    "servings": 2,
+    "xp": 55,
+    "iconSprite": "flour",
+    "equipment": [
+      "gas-stove"
+    ],
+    "nutrition": {
+      "kcal": 280,
+      "protein": "7g",
+      "fat": "9g",
+      "carbs": "42g"
+    },
+    "ingredients": [
+      {
+        "key": "flour",
+        "name": "Flour",
+        "qty": 1.5,
+        "unit": "cups",
+        "sprite": "flour",
+        "substitutes": []
+      },
+      {
+        "key": "cabbage",
+        "name": "Cabbage",
+        "qty": 2,
+        "unit": "cups",
+        "sprite": "cabbage",
+        "substitutes": []
+      },
+      {
+        "key": "onion",
+        "name": "Onion",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "onion",
+        "substitutes": []
+      },
+      {
+        "key": "garlic",
+        "name": "Garlic",
+        "qty": 3,
+        "unit": "cloves",
+        "sprite": "garlic",
+        "substitutes": []
+      },
+      {
+        "key": "oil",
+        "name": "Cooking Oil",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "oil",
+        "substitutes": []
+      },
+      {
+        "key": "soysauce",
+        "name": "Soy Sauce",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "soysauce",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Knead a firm dough and rest it covered.",
+        "timerSeconds": 900
+      },
+      {
+        "text": "Saute cabbage, onion and garlic, then cool.",
+        "timerSeconds": 300
+      },
+      {
+        "text": "Fill, pleat and steam for ten minutes.",
+        "timerSeconds": 600
+      }
+    ]
+  },
+  {
+    "id": "dal-tadka",
+    "slug": "dal-tadka",
+    "image": null,
+    "title": "Dal Tadka",
+    "category": "Indian Classics",
+    "cuisine": "North Indian",
+    "source": "curated",
+    "description": "Yellow dal finished with a sizzling ghee tempering.",
+    "cookTimeMinutes": 20,
+    "cookTimeLabel": "20 min",
+    "servings": 2,
+    "xp": 40,
+    "iconSprite": "dal",
+    "equipment": [
+      "single-burner",
+      "gas-stove"
+    ],
+    "nutrition": {
+      "kcal": 260,
+      "protein": "14g",
+      "fat": "9g",
+      "carbs": "32g"
+    },
+    "ingredients": [
+      {
+        "key": "dal",
+        "name": "Dal",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "dal",
+        "substitutes": []
+      },
+      {
+        "key": "onion",
+        "name": "Onion",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "onion",
+        "substitutes": []
+      },
+      {
+        "key": "tomato",
+        "name": "Tomato",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "tomato",
+        "substitutes": []
+      },
+      {
+        "key": "garlic",
+        "name": "Garlic",
+        "qty": 3,
+        "unit": "cloves",
+        "sprite": "garlic",
+        "substitutes": []
+      },
+      {
+        "key": "ghee",
+        "name": "Ghee",
+        "qty": 2,
+        "unit": "tbsp",
+        "sprite": "butter",
+        "substitutes": []
+      },
+      {
+        "key": "spices",
+        "name": "Spices & Masala",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "spices",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Boil the dal with turmeric until creamy.",
+        "timerSeconds": 900
+      },
+      {
+        "text": "Fry onion, tomato and garlic into a masala.",
+        "timerSeconds": 420
+      },
+      {
+        "text": "Fold together and pour over a ghee tempering.",
+        "timerSeconds": 180
+      }
+    ]
+  },
+  {
+    "id": "dal-makhani",
+    "slug": "dal-makhani",
+    "image": null,
+    "title": "Dal Makhani",
+    "category": "Indian Classics",
+    "cuisine": "Punjabi",
+    "source": "curated",
+    "description": "Black dal simmered slow with butter and cream.",
+    "cookTimeMinutes": 30,
+    "cookTimeLabel": "30 min",
+    "servings": 2,
+    "xp": 55,
+    "iconSprite": "dal",
+    "equipment": [
+      "gas-stove"
+    ],
+    "nutrition": {
+      "kcal": 380,
+      "protein": "16g",
+      "fat": "22g",
+      "carbs": "30g"
+    },
+    "ingredients": [
+      {
+        "key": "dal",
+        "name": "Dal",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "dal",
+        "substitutes": []
+      },
+      {
+        "key": "rajma",
+        "name": "Rajma",
+        "qty": 0.25,
+        "unit": "cups",
+        "sprite": "dal",
+        "substitutes": []
+      },
+      {
+        "key": "butter",
+        "name": "Butter",
+        "qty": 2,
+        "unit": "tbsp",
+        "sprite": "butter",
+        "substitutes": []
+      },
+      {
+        "key": "cream",
+        "name": "Cream",
+        "qty": 50,
+        "unit": "ml",
+        "sprite": "milk",
+        "substitutes": []
+      },
+      {
+        "key": "tomato",
+        "name": "Tomato",
+        "qty": 2,
+        "unit": "pcs",
+        "sprite": "tomato",
+        "substitutes": []
+      },
+      {
+        "key": "spices",
+        "name": "Spices & Masala",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "spices",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Pressure-cook dal and rajma until very soft.",
+        "timerSeconds": 1500
+      },
+      {
+        "text": "Simmer with tomato and masala for twenty minutes.",
+        "timerSeconds": 1200
+      },
+      {
+        "text": "Finish with butter and cream off the heat.",
+        "timerSeconds": 60
+      }
+    ]
+  },
+  {
+    "id": "paneer-butter-masala",
+    "slug": "paneer-butter-masala",
+    "image": null,
+    "title": "Paneer Butter Masala",
+    "category": "Indian Classics",
+    "cuisine": "Punjabi",
+    "source": "curated",
+    "description": "Velvety tomato gravy with soft paneer cubes.",
+    "cookTimeMinutes": 25,
+    "cookTimeLabel": "25 min",
+    "servings": 2,
+    "xp": 55,
+    "iconSprite": "paneer",
+    "equipment": [
+      "gas-stove"
+    ],
+    "nutrition": {
+      "kcal": 420,
+      "protein": "20g",
+      "fat": "30g",
+      "carbs": "18g"
+    },
+    "ingredients": [
+      {
+        "key": "paneer",
+        "name": "Paneer",
+        "qty": 200,
+        "unit": "g",
+        "sprite": "paneer",
+        "substitutes": []
+      },
+      {
+        "key": "tomato",
+        "name": "Tomato",
+        "qty": 3,
+        "unit": "pcs",
+        "sprite": "tomato",
+        "substitutes": []
+      },
+      {
+        "key": "butter",
+        "name": "Butter",
+        "qty": 2,
+        "unit": "tbsp",
+        "sprite": "butter",
+        "substitutes": []
+      },
+      {
+        "key": "cream",
+        "name": "Cream",
+        "qty": 50,
+        "unit": "ml",
+        "sprite": "milk",
+        "substitutes": []
+      },
+      {
+        "key": "spices",
+        "name": "Spices & Masala",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "spices",
+        "substitutes": []
+      },
+      {
+        "key": "onion",
+        "name": "Onion",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "onion",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Boil and blend the tomatoes into a smooth puree.",
+        "timerSeconds": 600
+      },
+      {
+        "text": "Cook the puree with butter and masala until glossy.",
+        "timerSeconds": 600
+      },
+      {
+        "text": "Add paneer and cream, then simmer gently.",
+        "timerSeconds": 300
+      }
+    ]
+  },
+  {
+    "id": "palak-paneer",
+    "slug": "palak-paneer",
+    "image": null,
+    "title": "Palak Paneer",
+    "category": "Indian Classics",
+    "cuisine": "North Indian",
+    "source": "curated",
+    "description": "Silky spinach gravy with golden paneer.",
+    "cookTimeMinutes": 25,
+    "cookTimeLabel": "25 min",
+    "servings": 2,
+    "xp": 55,
+    "iconSprite": "paneer",
+    "equipment": [
+      "gas-stove"
+    ],
+    "nutrition": {
+      "kcal": 340,
+      "protein": "22g",
+      "fat": "24g",
+      "carbs": "12g"
+    },
+    "ingredients": [
+      {
+        "key": "spinach",
+        "name": "Spinach",
+        "qty": 4,
+        "unit": "cups",
+        "sprite": "cabbage",
+        "substitutes": []
+      },
+      {
+        "key": "paneer",
+        "name": "Paneer",
+        "qty": 200,
+        "unit": "g",
+        "sprite": "paneer",
+        "substitutes": []
+      },
+      {
+        "key": "onion",
+        "name": "Onion",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "onion",
+        "substitutes": []
+      },
+      {
+        "key": "garlic",
+        "name": "Garlic",
+        "qty": 3,
+        "unit": "cloves",
+        "sprite": "garlic",
+        "substitutes": []
+      },
+      {
+        "key": "spices",
+        "name": "Spices & Masala",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "spices",
+        "substitutes": []
+      },
+      {
+        "key": "cream",
+        "name": "Cream",
+        "qty": 30,
+        "unit": "ml",
+        "sprite": "milk",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Blanch the spinach, then shock it in cold water.",
+        "timerSeconds": 180
+      },
+      {
+        "text": "Blend to a smooth puree and keep the colour bright.",
+        "timerSeconds": 60
+      },
+      {
+        "text": "Cook with onion, garlic and masala, then add paneer.",
+        "timerSeconds": 480
+      }
+    ]
+  },
+  {
+    "id": "aloo-matar",
+    "slug": "aloo-matar",
+    "image": null,
+    "title": "Aloo Matar",
+    "category": "Indian Classics",
+    "cuisine": "North Indian",
+    "source": "curated",
+    "description": "Potato and peas in a simple tomato masala.",
+    "cookTimeMinutes": 20,
+    "cookTimeLabel": "20 min",
+    "servings": 2,
+    "xp": 40,
+    "iconSprite": "potato",
+    "equipment": [
+      "single-burner"
+    ],
+    "nutrition": {
+      "kcal": 280,
+      "protein": "8g",
+      "fat": "10g",
+      "carbs": "38g"
+    },
+    "ingredients": [
+      {
+        "key": "potato",
+        "name": "Potato",
+        "qty": 3,
+        "unit": "pcs",
+        "sprite": "potato",
+        "substitutes": []
+      },
+      {
+        "key": "peas",
+        "name": "Green Peas",
+        "qty": 1,
+        "unit": "cups",
+        "sprite": "peas",
+        "substitutes": []
+      },
+      {
+        "key": "tomato",
+        "name": "Tomato",
+        "qty": 2,
+        "unit": "pcs",
+        "sprite": "tomato",
+        "substitutes": []
+      },
+      {
+        "key": "onion",
+        "name": "Onion",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "onion",
+        "substitutes": []
+      },
+      {
+        "key": "spices",
+        "name": "Spices & Masala",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "spices",
+        "substitutes": []
+      },
+      {
+        "key": "oil",
+        "name": "Cooking Oil",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "oil",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Fry onion until golden, then add tomato and masala.",
+        "timerSeconds": 420
+      },
+      {
+        "text": "Add cubed potato with a splash of water and cover.",
+        "timerSeconds": 600
+      },
+      {
+        "text": "Stir in the peas and cook until tender.",
+        "timerSeconds": 300
+      }
+    ]
+  },
+  {
+    "id": "jeera-aloo",
+    "slug": "jeera-aloo",
+    "image": null,
+    "title": "Jeera Aloo",
+    "category": "Indian Classics",
+    "cuisine": "North Indian",
+    "source": "curated",
+    "description": "Cumin-tossed potatoes, crisp at the edges.",
+    "cookTimeMinutes": 15,
+    "cookTimeLabel": "15 min",
+    "servings": 2,
+    "xp": 30,
+    "iconSprite": "potato",
+    "equipment": [
+      "single-burner"
+    ],
+    "nutrition": {
+      "kcal": 240,
+      "protein": "5g",
+      "fat": "10g",
+      "carbs": "32g"
+    },
+    "ingredients": [
+      {
+        "key": "potato",
+        "name": "Potato",
+        "qty": 3,
+        "unit": "pcs",
+        "sprite": "potato",
+        "substitutes": []
+      },
+      {
+        "key": "spices",
+        "name": "Spices & Masala",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "spices",
+        "substitutes": []
+      },
+      {
+        "key": "oil",
+        "name": "Cooking Oil",
+        "qty": 2,
+        "unit": "tbsp",
+        "sprite": "oil",
+        "substitutes": []
+      },
+      {
+        "key": "chilli",
+        "name": "Green Chilli",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "chilli",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Boil and cube the potatoes.",
+        "timerSeconds": 600
+      },
+      {
+        "text": "Splutter cumin in hot oil.",
+        "timerSeconds": 60
+      },
+      {
+        "text": "Toss the potatoes until the edges crisp, then season.",
+        "timerSeconds": 300
+      }
+    ]
+  },
+  {
+    "id": "chana-masala",
+    "slug": "chana-masala",
+    "image": null,
+    "title": "Chana Masala",
+    "category": "Indian Classics",
+    "cuisine": "North Indian",
+    "source": "curated",
+    "description": "Chickpeas in a dark, tangy onion-tomato gravy.",
+    "cookTimeMinutes": 25,
+    "cookTimeLabel": "25 min",
+    "servings": 2,
+    "xp": 45,
+    "iconSprite": "chickpea",
+    "equipment": [
+      "single-burner"
+    ],
+    "nutrition": {
+      "kcal": 320,
+      "protein": "14g",
+      "fat": "10g",
+      "carbs": "44g"
+    },
+    "ingredients": [
+      {
+        "key": "chickpea",
+        "name": "Chickpea",
+        "qty": 1,
+        "unit": "cups",
+        "sprite": "chickpea",
+        "substitutes": []
+      },
+      {
+        "key": "onion",
+        "name": "Onion",
+        "qty": 2,
+        "unit": "pcs",
+        "sprite": "onion",
+        "substitutes": []
+      },
+      {
+        "key": "tomato",
+        "name": "Tomato",
+        "qty": 2,
+        "unit": "pcs",
+        "sprite": "tomato",
+        "substitutes": []
+      },
+      {
+        "key": "spices",
+        "name": "Spices & Masala",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "spices",
+        "substitutes": []
+      },
+      {
+        "key": "oil",
+        "name": "Cooking Oil",
+        "qty": 2,
+        "unit": "tbsp",
+        "sprite": "oil",
+        "substitutes": []
+      },
+      {
+        "key": "lemon",
+        "name": "Lemon",
+        "qty": 0.5,
+        "unit": "pcs",
+        "sprite": "lemon",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Brown the onions slowly for real depth.",
+        "timerSeconds": 600
+      },
+      {
+        "text": "Add tomato and chana masala, cooking until the oil separates.",
+        "timerSeconds": 480
+      },
+      {
+        "text": "Fold in the chickpeas and simmer to thicken.",
+        "timerSeconds": 600
+      }
+    ]
+  },
+  {
+    "id": "rajma-masala",
+    "slug": "rajma-masala",
+    "image": null,
+    "title": "Rajma Masala",
+    "category": "Indian Classics",
+    "cuisine": "Punjabi",
+    "source": "curated",
+    "description": "Kidney beans cooked down until the gravy clings.",
+    "cookTimeMinutes": 30,
+    "cookTimeLabel": "30 min",
+    "servings": 2,
+    "xp": 50,
+    "iconSprite": "dal",
+    "equipment": [
+      "gas-stove"
+    ],
+    "nutrition": {
+      "kcal": 340,
+      "protein": "15g",
+      "fat": "9g",
+      "carbs": "46g"
+    },
+    "ingredients": [
+      {
+        "key": "rajma",
+        "name": "Rajma",
+        "qty": 1,
+        "unit": "cups",
+        "sprite": "dal",
+        "substitutes": []
+      },
+      {
+        "key": "onion",
+        "name": "Onion",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "onion",
+        "substitutes": []
+      },
+      {
+        "key": "tomato",
+        "name": "Tomato",
+        "qty": 3,
+        "unit": "pcs",
+        "sprite": "tomato",
+        "substitutes": []
+      },
+      {
+        "key": "spices",
+        "name": "Spices & Masala",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "spices",
+        "substitutes": []
+      },
+      {
+        "key": "oil",
+        "name": "Cooking Oil",
+        "qty": 2,
+        "unit": "tbsp",
+        "sprite": "oil",
+        "substitutes": []
+      },
+      {
+        "key": "ginger",
+        "name": "Ginger",
+        "qty": 1,
+        "unit": "inch",
+        "sprite": "garlic",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Soak and pressure-cook the rajma until soft.",
+        "timerSeconds": 1800
+      },
+      {
+        "text": "Fry onion, ginger and tomato into a thick masala.",
+        "timerSeconds": 600
+      },
+      {
+        "text": "Add rajma and simmer until the gravy is glossy.",
+        "timerSeconds": 900
+      }
+    ]
+  },
+  {
+    "id": "baingan-bharta",
+    "slug": "baingan-bharta",
+    "image": null,
+    "title": "Baingan Bharta",
+    "category": "Indian Classics",
+    "cuisine": "Punjabi",
+    "source": "curated",
+    "description": "Smoky roasted brinjal mashed into a soft masala.",
+    "cookTimeMinutes": 25,
+    "cookTimeLabel": "25 min",
+    "servings": 2,
+    "xp": 45,
+    "iconSprite": "onion",
+    "equipment": [
+      "gas-stove"
+    ],
+    "nutrition": {
+      "kcal": 250,
+      "protein": "6g",
+      "fat": "12g",
+      "carbs": "28g"
+    },
+    "ingredients": [
+      {
+        "key": "brinjal",
+        "name": "Brinjal",
+        "qty": 2,
+        "unit": "pcs",
+        "sprite": "onion",
+        "substitutes": []
+      },
+      {
+        "key": "onion",
+        "name": "Onion",
+        "qty": 2,
+        "unit": "pcs",
+        "sprite": "onion",
+        "substitutes": []
+      },
+      {
+        "key": "tomato",
+        "name": "Tomato",
+        "qty": 2,
+        "unit": "pcs",
+        "sprite": "tomato",
+        "substitutes": []
+      },
+      {
+        "key": "garlic",
+        "name": "Garlic",
+        "qty": 3,
+        "unit": "cloves",
+        "sprite": "garlic",
+        "substitutes": []
+      },
+      {
+        "key": "oil",
+        "name": "Cooking Oil",
+        "qty": 2,
+        "unit": "tbsp",
+        "sprite": "oil",
+        "substitutes": []
+      },
+      {
+        "key": "spices",
+        "name": "Spices & Masala",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "spices",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Roast the brinjal directly over the flame until collapsed.",
+        "timerSeconds": 900
+      },
+      {
+        "text": "Peel and mash the flesh.",
+        "timerSeconds": 120
+      },
+      {
+        "text": "Fry onion, garlic and tomato, then fold the brinjal through.",
+        "timerSeconds": 600
+      }
+    ]
+  },
+  {
+    "id": "bhindi-masala",
+    "slug": "bhindi-masala",
+    "image": null,
+    "title": "Bhindi Masala",
+    "category": "Indian Classics",
+    "cuisine": "North Indian",
+    "source": "curated",
+    "description": "Okra seared until crisp, never slimy.",
+    "cookTimeMinutes": 20,
+    "cookTimeLabel": "20 min",
+    "servings": 2,
+    "xp": 40,
+    "iconSprite": "chilli",
+    "equipment": [
+      "single-burner"
+    ],
+    "nutrition": {
+      "kcal": 240,
+      "protein": "5g",
+      "fat": "11g",
+      "carbs": "28g"
+    },
+    "ingredients": [
+      {
+        "key": "okra",
+        "name": "Okra",
+        "qty": 3,
+        "unit": "cups",
+        "sprite": "chilli",
+        "substitutes": []
+      },
+      {
+        "key": "onion",
+        "name": "Onion",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "onion",
+        "substitutes": []
+      },
+      {
+        "key": "tomato",
+        "name": "Tomato",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "tomato",
+        "substitutes": []
+      },
+      {
+        "key": "spices",
+        "name": "Spices & Masala",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "spices",
+        "substitutes": []
+      },
+      {
+        "key": "oil",
+        "name": "Cooking Oil",
+        "qty": 2,
+        "unit": "tbsp",
+        "sprite": "oil",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Wash and dry the okra completely, then slice.",
+        "timerSeconds": 300
+      },
+      {
+        "text": "Sear in hot oil without stirring too often.",
+        "timerSeconds": 480
+      },
+      {
+        "text": "Add onion, tomato and masala and toss for two minutes.",
+        "timerSeconds": 120
+      }
+    ]
+  },
+  {
+    "id": "matar-paneer",
+    "slug": "matar-paneer",
+    "image": null,
+    "title": "Matar Paneer",
+    "category": "Indian Classics",
+    "cuisine": "North Indian",
+    "source": "curated",
+    "description": "Peas and paneer in a lightly sweet tomato gravy.",
+    "cookTimeMinutes": 25,
+    "cookTimeLabel": "25 min",
+    "servings": 2,
+    "xp": 50,
+    "iconSprite": "paneer",
+    "equipment": [
+      "single-burner"
+    ],
+    "nutrition": {
+      "kcal": 380,
+      "protein": "20g",
+      "fat": "26g",
+      "carbs": "18g"
+    },
+    "ingredients": [
+      {
+        "key": "peas",
+        "name": "Green Peas",
+        "qty": 1,
+        "unit": "cups",
+        "sprite": "peas",
+        "substitutes": []
+      },
+      {
+        "key": "paneer",
+        "name": "Paneer",
+        "qty": 200,
+        "unit": "g",
+        "sprite": "paneer",
+        "substitutes": []
+      },
+      {
+        "key": "tomato",
+        "name": "Tomato",
+        "qty": 3,
+        "unit": "pcs",
+        "sprite": "tomato",
+        "substitutes": []
+      },
+      {
+        "key": "onion",
+        "name": "Onion",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "onion",
+        "substitutes": []
+      },
+      {
+        "key": "spices",
+        "name": "Spices & Masala",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "spices",
+        "substitutes": []
+      },
+      {
+        "key": "butter",
+        "name": "Butter",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "butter",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Fry onion, then tomato and masala into a smooth base.",
+        "timerSeconds": 600
+      },
+      {
+        "text": "Add peas with a little water and cook through.",
+        "timerSeconds": 480
+      },
+      {
+        "text": "Fold in paneer cubes and finish with butter.",
+        "timerSeconds": 240
+      }
+    ]
+  },
+  {
+    "id": "egg-curry",
+    "slug": "egg-curry",
+    "image": null,
+    "title": "Dhaba Egg Curry",
+    "category": "Indian Classics",
+    "cuisine": "Dhaba",
+    "source": "curated",
+    "description": "Boiled eggs in a fiery onion-tomato gravy.",
+    "cookTimeMinutes": 25,
+    "cookTimeLabel": "25 min",
+    "servings": 2,
+    "xp": 45,
+    "iconSprite": "egg",
+    "equipment": [
+      "single-burner"
+    ],
+    "nutrition": {
+      "kcal": 330,
+      "protein": "18g",
+      "fat": "22g",
+      "carbs": "14g"
+    },
+    "ingredients": [
+      {
+        "key": "egg",
+        "name": "Egg",
+        "qty": 4,
+        "unit": "pcs",
+        "sprite": "egg",
+        "substitutes": []
+      },
+      {
+        "key": "tomato",
+        "name": "Tomato",
+        "qty": 3,
+        "unit": "pcs",
+        "sprite": "tomato",
+        "substitutes": []
+      },
+      {
+        "key": "onion",
+        "name": "Onion",
+        "qty": 2,
+        "unit": "pcs",
+        "sprite": "onion",
+        "substitutes": []
+      },
+      {
+        "key": "garlic",
+        "name": "Garlic",
+        "qty": 3,
+        "unit": "cloves",
+        "sprite": "garlic",
+        "substitutes": []
+      },
+      {
+        "key": "spices",
+        "name": "Spices & Masala",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "spices",
+        "substitutes": []
+      },
+      {
+        "key": "oil",
+        "name": "Cooking Oil",
+        "qty": 2,
+        "unit": "tbsp",
+        "sprite": "oil",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Boil the eggs, peel and halve them.",
+        "timerSeconds": 600
+      },
+      {
+        "text": "Fry onion, garlic and tomato into a thick masala.",
+        "timerSeconds": 720
+      },
+      {
+        "text": "Add water, simmer, then nestle the eggs in.",
+        "timerSeconds": 300
+      }
+    ]
+  },
+  {
+    "id": "kadhi-chawal",
+    "slug": "kadhi-chawal",
+    "image": null,
+    "title": "Kadhi Chawal",
+    "category": "Indian Classics",
+    "cuisine": "North Indian",
+    "source": "curated",
+    "description": "Tangy curd and besan curry over plain rice.",
+    "cookTimeMinutes": 25,
+    "cookTimeLabel": "25 min",
+    "servings": 2,
+    "xp": 45,
+    "iconSprite": "curd",
+    "equipment": [
+      "single-burner"
+    ],
+    "nutrition": {
+      "kcal": 360,
+      "protein": "14g",
+      "fat": "10g",
+      "carbs": "54g"
+    },
+    "ingredients": [
+      {
+        "key": "curd",
+        "name": "Curd",
+        "qty": 2,
+        "unit": "cups",
+        "sprite": "curd",
+        "substitutes": []
+      },
+      {
+        "key": "besan",
+        "name": "Besan",
+        "qty": 0.5,
+        "unit": "cups",
+        "sprite": "flour",
+        "substitutes": []
+      },
+      {
+        "key": "onion",
+        "name": "Onion",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "onion",
+        "substitutes": []
+      },
+      {
+        "key": "spices",
+        "name": "Spices & Masala",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "spices",
+        "substitutes": []
+      },
+      {
+        "key": "rice",
+        "name": "Rice",
+        "qty": 1,
+        "unit": "cups",
+        "sprite": "rice",
+        "substitutes": []
+      },
+      {
+        "key": "oil",
+        "name": "Cooking Oil",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "oil",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Whisk curd and besan smooth with water.",
+        "timerSeconds": 120
+      },
+      {
+        "text": "Simmer gently with onion and masala for fifteen minutes.",
+        "timerSeconds": 900
+      },
+      {
+        "text": "Temper with spices and serve over rice.",
+        "timerSeconds": 60
+      }
+    ]
+  },
+  {
+    "id": "masala-dosa",
+    "slug": "masala-dosa",
+    "image": null,
+    "title": "Masala Dosa",
+    "category": "South Indian",
+    "cuisine": "Udupi",
+    "source": "curated",
+    "description": "Crisp fermented crepe wrapped around spiced potato.",
+    "cookTimeMinutes": 20,
+    "cookTimeLabel": "20 min",
+    "servings": 1,
+    "xp": 45,
+    "iconSprite": "flame",
+    "equipment": [
+      "gas-stove"
+    ],
+    "nutrition": {
+      "kcal": 380,
+      "protein": "9g",
+      "fat": "14g",
+      "carbs": "54g"
+    },
+    "ingredients": [
+      {
+        "key": "dosabatter",
+        "name": "Dosa Batter",
+        "qty": 1,
+        "unit": "cups",
+        "sprite": "flour",
+        "substitutes": []
+      },
+      {
+        "key": "potato",
+        "name": "Potato",
+        "qty": 2,
+        "unit": "pcs",
+        "sprite": "potato",
+        "substitutes": []
+      },
+      {
+        "key": "onion",
+        "name": "Onion",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "onion",
+        "substitutes": []
+      },
+      {
+        "key": "chilli",
+        "name": "Green Chilli",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "chilli",
+        "substitutes": []
+      },
+      {
+        "key": "oil",
+        "name": "Cooking Oil",
+        "qty": 2,
+        "unit": "tbsp",
+        "sprite": "oil",
+        "substitutes": []
+      },
+      {
+        "key": "mustard",
+        "name": "Mustard Seeds",
+        "qty": 1,
+        "unit": "tsp",
+        "sprite": "spices",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Temper mustard, onion and chilli, then fold in mashed potato.",
+        "timerSeconds": 420
+      },
+      {
+        "text": "Spread batter thin on a very hot pan.",
+        "timerSeconds": 120
+      },
+      {
+        "text": "Drizzle oil, crisp the base and fold over the filling.",
+        "timerSeconds": 180
+      }
+    ]
+  },
+  {
+    "id": "idli-sambar",
+    "slug": "idli-sambar",
+    "image": null,
+    "title": "Idli Sambar",
+    "category": "South Indian",
+    "cuisine": "Tamil",
+    "source": "curated",
+    "description": "Steamed idlis with a tamarind-lentil sambar.",
+    "cookTimeMinutes": 25,
+    "cookTimeLabel": "25 min",
+    "servings": 2,
+    "xp": 45,
+    "iconSprite": "flour",
+    "equipment": [
+      "gas-stove"
+    ],
+    "nutrition": {
+      "kcal": 320,
+      "protein": "12g",
+      "fat": "6g",
+      "carbs": "56g"
+    },
+    "ingredients": [
+      {
+        "key": "idlibatter",
+        "name": "Idli Batter",
+        "qty": 1.5,
+        "unit": "cups",
+        "sprite": "flour",
+        "substitutes": []
+      },
+      {
+        "key": "dal",
+        "name": "Dal",
+        "qty": 0.5,
+        "unit": "tbsp",
+        "sprite": "dal",
+        "substitutes": []
+      },
+      {
+        "key": "tamarind",
+        "name": "Tamarind",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "spices",
+        "substitutes": []
+      },
+      {
+        "key": "tomato",
+        "name": "Tomato",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "tomato",
+        "substitutes": []
+      },
+      {
+        "key": "spices",
+        "name": "Spices & Masala",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "spices",
+        "substitutes": []
+      },
+      {
+        "key": "mustard",
+        "name": "Mustard Seeds",
+        "qty": 1,
+        "unit": "tsp",
+        "sprite": "spices",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Steam the batter in greased idli plates.",
+        "timerSeconds": 720
+      },
+      {
+        "text": "Cook dal with tamarind, tomato and sambar masala.",
+        "timerSeconds": 900
+      },
+      {
+        "text": "Temper with mustard and pour over the idlis.",
+        "timerSeconds": 60
+      }
+    ]
+  },
+  {
+    "id": "tomato-rasam",
+    "slug": "tomato-rasam",
+    "image": null,
+    "title": "Tomato Rasam",
+    "category": "South Indian",
+    "cuisine": "Tamil",
+    "source": "curated",
+    "description": "Thin, peppery tomato broth — the best thing for a cold.",
+    "cookTimeMinutes": 20,
+    "cookTimeLabel": "20 min",
+    "servings": 2,
+    "xp": 40,
+    "iconSprite": "tomato",
+    "equipment": [
+      "single-burner"
+    ],
+    "nutrition": {
+      "kcal": 150,
+      "protein": "5g",
+      "fat": "4g",
+      "carbs": "22g"
+    },
+    "ingredients": [
+      {
+        "key": "tomato",
+        "name": "Tomato",
+        "qty": 3,
+        "unit": "pcs",
+        "sprite": "tomato",
+        "substitutes": []
+      },
+      {
+        "key": "tamarind",
+        "name": "Tamarind",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "spices",
+        "substitutes": []
+      },
+      {
+        "key": "garlic",
+        "name": "Garlic",
+        "qty": 3,
+        "unit": "cloves",
+        "sprite": "garlic",
+        "substitutes": []
+      },
+      {
+        "key": "spices",
+        "name": "Spices & Masala",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "spices",
+        "substitutes": []
+      },
+      {
+        "key": "dal",
+        "name": "Dal",
+        "qty": 0.25,
+        "unit": "tbsp",
+        "sprite": "dal",
+        "substitutes": []
+      },
+      {
+        "key": "curryleaves",
+        "name": "Curry Leaves",
+        "qty": 1,
+        "unit": "sprig",
+        "sprite": "spices",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Simmer dal water with tomato and tamarind.",
+        "timerSeconds": 600
+      },
+      {
+        "text": "Crush garlic and pepper in and let it infuse.",
+        "timerSeconds": 300
+      },
+      {
+        "text": "Temper curry leaves and pour in just before serving.",
+        "timerSeconds": 60
+      }
+    ]
+  },
+  {
+    "id": "ven-pongal",
+    "slug": "ven-pongal",
+    "image": null,
+    "title": "Ven Pongal",
+    "category": "South Indian",
+    "cuisine": "Tamil",
+    "source": "curated",
+    "description": "Rice and moong cooked soft with ghee, pepper and cashew.",
+    "cookTimeMinutes": 25,
+    "cookTimeLabel": "25 min",
+    "servings": 2,
+    "xp": 45,
+    "iconSprite": "rice",
+    "equipment": [
+      "single-burner"
+    ],
+    "nutrition": {
+      "kcal": 380,
+      "protein": "13g",
+      "fat": "14g",
+      "carbs": "50g"
+    },
+    "ingredients": [
+      {
+        "key": "rice",
+        "name": "Rice",
+        "qty": 0.75,
+        "unit": "cups",
+        "sprite": "rice",
+        "substitutes": []
+      },
+      {
+        "key": "moong",
+        "name": "Moong Dal",
+        "qty": 0.5,
+        "unit": "cups",
+        "sprite": "dal",
+        "substitutes": []
+      },
+      {
+        "key": "ghee",
+        "name": "Ghee",
+        "qty": 3,
+        "unit": "tbsp",
+        "sprite": "butter",
+        "substitutes": []
+      },
+      {
+        "key": "spices",
+        "name": "Spices & Masala",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "spices",
+        "substitutes": []
+      },
+      {
+        "key": "cashew",
+        "name": "Cashew",
+        "qty": 2,
+        "unit": "tbsp",
+        "sprite": "peanuts",
+        "substitutes": []
+      },
+      {
+        "key": "curryleaves",
+        "name": "Curry Leaves",
+        "qty": 1,
+        "unit": "sprig",
+        "sprite": "spices",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Roast moong dal until it smells nutty.",
+        "timerSeconds": 180
+      },
+      {
+        "text": "Cook rice and dal together until very soft.",
+        "timerSeconds": 1200
+      },
+      {
+        "text": "Fry cashew and pepper in ghee and fold through.",
+        "timerSeconds": 180
+      }
+    ]
+  },
+  {
+    "id": "rava-kesari",
+    "slug": "rava-kesari",
+    "image": null,
+    "title": "Rava Kesari",
+    "category": "South Indian",
+    "cuisine": "Tamil",
+    "source": "curated",
+    "description": "Ghee-rich semolina sweet in saffron-orange gold.",
+    "cookTimeMinutes": 20,
+    "cookTimeLabel": "20 min",
+    "servings": 2,
+    "xp": 40,
+    "iconSprite": "flour",
+    "equipment": [
+      "single-burner"
+    ],
+    "nutrition": {
+      "kcal": 340,
+      "protein": "6g",
+      "fat": "12g",
+      "carbs": "52g"
+    },
+    "ingredients": [
+      {
+        "key": "sooji",
+        "name": "Sooji",
+        "qty": 1,
+        "unit": "cups",
+        "sprite": "flour",
+        "substitutes": []
+      },
+      {
+        "key": "sugar",
+        "name": "Sugar",
+        "qty": 4,
+        "unit": "tbsp",
+        "sprite": "sugar",
+        "substitutes": []
+      },
+      {
+        "key": "ghee",
+        "name": "Ghee",
+        "qty": 3,
+        "unit": "tbsp",
+        "sprite": "butter",
+        "substitutes": []
+      },
+      {
+        "key": "cardamom",
+        "name": "Cardamom",
+        "qty": 1,
+        "unit": "pinch",
+        "sprite": "cardamom",
+        "substitutes": []
+      },
+      {
+        "key": "cashew",
+        "name": "Cashew",
+        "qty": 2,
+        "unit": "tbsp",
+        "sprite": "peanuts",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Roast the sooji in ghee until golden.",
+        "timerSeconds": 300
+      },
+      {
+        "text": "Add hot water slowly, stirring out every lump.",
+        "timerSeconds": 240
+      },
+      {
+        "text": "Stir in sugar, cardamom and fried cashew.",
+        "timerSeconds": 240
+      }
+    ]
+  },
+  {
+    "id": "filter-coffee",
+    "slug": "filter-coffee",
+    "image": null,
+    "title": "Filter Coffee",
+    "category": "South Indian",
+    "cuisine": "Tamil",
+    "source": "curated",
+    "description": "Strong decoction, hot milk, and a proper frothy pour.",
+    "cookTimeMinutes": 8,
+    "cookTimeLabel": "8 min",
+    "servings": 1,
+    "xp": 20,
+    "iconSprite": "coffee",
+    "equipment": [
+      "kettle"
+    ],
+    "nutrition": {
+      "kcal": 120,
+      "protein": "4g",
+      "fat": "4g",
+      "carbs": "16g"
+    },
+    "ingredients": [
+      {
+        "key": "coffee",
+        "name": "Coffee",
+        "qty": 2,
+        "unit": "tsp",
+        "sprite": "coffee",
+        "substitutes": []
+      },
+      {
+        "key": "milk",
+        "name": "Milk",
+        "qty": 200,
+        "unit": "ml",
+        "sprite": "milk",
+        "substitutes": []
+      },
+      {
+        "key": "sugar",
+        "name": "Sugar",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "sugar",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Brew a strong coffee decoction.",
+        "timerSeconds": 240
+      },
+      {
+        "text": "Heat the milk until steaming.",
+        "timerSeconds": 180
+      },
+      {
+        "text": "Pour back and forth to build a froth, then sweeten.",
+        "timerSeconds": 30
+      }
+    ]
+  },
+  {
+    "id": "medu-vada",
+    "slug": "medu-vada",
+    "image": null,
+    "title": "Medu Vada",
+    "category": "South Indian",
+    "cuisine": "Tamil",
+    "source": "curated",
+    "description": "Crisp urad dal doughnuts with a soft, airy centre.",
+    "cookTimeMinutes": 25,
+    "cookTimeLabel": "25 min",
+    "servings": 2,
+    "xp": 45,
+    "iconSprite": "dal",
+    "equipment": [
+      "gas-stove"
+    ],
+    "nutrition": {
+      "kcal": 320,
+      "protein": "11g",
+      "fat": "18g",
+      "carbs": "28g"
+    },
+    "ingredients": [
+      {
+        "key": "urad",
+        "name": "Urad Dal",
+        "qty": 1,
+        "unit": "cups",
+        "sprite": "dal",
+        "substitutes": []
+      },
+      {
+        "key": "onion",
+        "name": "Onion",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "onion",
+        "substitutes": []
+      },
+      {
+        "key": "chilli",
+        "name": "Green Chilli",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "chilli",
+        "substitutes": []
+      },
+      {
+        "key": "oil",
+        "name": "Cooking Oil",
+        "qty": 3,
+        "unit": "tbsp",
+        "sprite": "oil",
+        "substitutes": []
+      },
+      {
+        "key": "curryleaves",
+        "name": "Curry Leaves",
+        "qty": 1,
+        "unit": "sprig",
+        "sprite": "spices",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Soak and grind the urad dal into a fluffy batter.",
+        "timerSeconds": 1800
+      },
+      {
+        "text": "Fold in onion, chilli and curry leaves.",
+        "timerSeconds": 120
+      },
+      {
+        "text": "Shape into rings and fry until deep golden.",
+        "timerSeconds": 480
+      }
+    ]
+  },
+  {
+    "id": "sambar-rice",
+    "slug": "sambar-rice",
+    "image": null,
+    "title": "Sambar Rice",
+    "category": "South Indian",
+    "cuisine": "Tamil",
+    "source": "curated",
+    "description": "One-pot rice, dal and tamarind with vegetables.",
+    "cookTimeMinutes": 25,
+    "cookTimeLabel": "25 min",
+    "servings": 2,
+    "xp": 45,
+    "iconSprite": "rice",
+    "equipment": [
+      "single-burner"
+    ],
+    "nutrition": {
+      "kcal": 350,
+      "protein": "13g",
+      "fat": "7g",
+      "carbs": "58g"
+    },
+    "ingredients": [
+      {
+        "key": "rice",
+        "name": "Rice",
+        "qty": 1,
+        "unit": "cups",
+        "sprite": "rice",
+        "substitutes": []
+      },
+      {
+        "key": "dal",
+        "name": "Dal",
+        "qty": 0.5,
+        "unit": "tbsp",
+        "sprite": "dal",
+        "substitutes": []
+      },
+      {
+        "key": "tamarind",
+        "name": "Tamarind",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "spices",
+        "substitutes": []
+      },
+      {
+        "key": "tomato",
+        "name": "Tomato",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "tomato",
+        "substitutes": []
+      },
+      {
+        "key": "spices",
+        "name": "Spices & Masala",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "spices",
+        "substitutes": []
+      },
+      {
+        "key": "mustard",
+        "name": "Mustard Seeds",
+        "qty": 1,
+        "unit": "tsp",
+        "sprite": "spices",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Cook rice and dal together until soft.",
+        "timerSeconds": 1200
+      },
+      {
+        "text": "Add tamarind water, tomato and sambar masala.",
+        "timerSeconds": 600
+      },
+      {
+        "text": "Simmer to thicken and finish with a mustard tempering.",
+        "timerSeconds": 300
+      }
+    ]
+  },
+  {
+    "id": "masala-chai",
+    "slug": "masala-chai",
+    "image": null,
+    "title": "Masala Chai",
+    "category": "Sweet & Drinks",
+    "cuisine": "Indian",
+    "source": "curated",
+    "description": "Strong tea boiled with milk, ginger and cardamom.",
+    "cookTimeMinutes": 8,
+    "cookTimeLabel": "8 min",
+    "servings": 2,
+    "xp": 20,
+    "iconSprite": "coffee",
+    "equipment": [
+      "kettle",
+      "single-burner"
+    ],
+    "nutrition": {
+      "kcal": 110,
+      "protein": "4g",
+      "fat": "4g",
+      "carbs": "14g"
+    },
+    "ingredients": [
+      {
+        "key": "tea",
+        "name": "Tea Leaves",
+        "qty": 2,
+        "unit": "tsp",
+        "sprite": "coffee",
+        "substitutes": []
+      },
+      {
+        "key": "milk",
+        "name": "Milk",
+        "qty": 200,
+        "unit": "ml",
+        "sprite": "milk",
+        "substitutes": []
+      },
+      {
+        "key": "sugar",
+        "name": "Sugar",
+        "qty": 2,
+        "unit": "tbsp",
+        "sprite": "sugar",
+        "substitutes": []
+      },
+      {
+        "key": "ginger",
+        "name": "Ginger",
+        "qty": 1,
+        "unit": "inch",
+        "sprite": "garlic",
+        "substitutes": []
+      },
+      {
+        "key": "cardamom",
+        "name": "Cardamom",
+        "qty": 1,
+        "unit": "pinch",
+        "sprite": "cardamom",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Boil water with crushed ginger and cardamom.",
+        "timerSeconds": 180
+      },
+      {
+        "text": "Add tea leaves and let it steep dark.",
+        "timerSeconds": 120
+      },
+      {
+        "text": "Pour in milk, bring to a boil and strain.",
+        "timerSeconds": 180
+      }
+    ]
+  },
+  {
+    "id": "cold-coffee-shake",
+    "slug": "cold-coffee-shake",
+    "image": null,
+    "title": "Cold Coffee Shake",
+    "category": "Sweet & Drinks",
+    "cuisine": "Cafe",
+    "source": "curated",
+    "description": "Thick iced coffee blended with milk and chocolate.",
+    "cookTimeMinutes": 6,
+    "cookTimeLabel": "6 min",
+    "servings": 1,
+    "xp": 20,
+    "iconSprite": "coffee",
+    "equipment": [
+      "no-cook"
+    ],
+    "nutrition": {
+      "kcal": 260,
+      "protein": "8g",
+      "fat": "9g",
+      "carbs": "36g"
+    },
+    "ingredients": [
+      {
+        "key": "coffee",
+        "name": "Coffee",
+        "qty": 2,
+        "unit": "tsp",
+        "sprite": "coffee",
+        "substitutes": []
+      },
+      {
+        "key": "milk",
+        "name": "Milk",
+        "qty": 250,
+        "unit": "ml",
+        "sprite": "milk",
+        "substitutes": []
+      },
+      {
+        "key": "sugar",
+        "name": "Sugar",
+        "qty": 2,
+        "unit": "tbsp",
+        "sprite": "sugar",
+        "substitutes": []
+      },
+      {
+        "key": "chocolate",
+        "name": "Chocolate",
+        "qty": 20,
+        "unit": "g",
+        "sprite": "coffee",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Dissolve coffee and sugar in a splash of warm water.",
+        "timerSeconds": 60
+      },
+      {
+        "text": "Blend with cold milk and chocolate until frothy.",
+        "timerSeconds": 60
+      },
+      {
+        "text": "Pour over ice.",
+        "timerSeconds": 0
+      }
+    ]
+  },
+  {
+    "id": "mango-lassi",
+    "slug": "mango-lassi",
+    "image": null,
+    "title": "Mango Lassi",
+    "category": "Sweet & Drinks",
+    "cuisine": "Punjabi",
+    "source": "curated",
+    "description": "Thick mango and curd, chilled and cardamom-scented.",
+    "cookTimeMinutes": 8,
+    "cookTimeLabel": "8 min",
+    "servings": 2,
+    "xp": 25,
+    "iconSprite": "curd",
+    "equipment": [
+      "no-cook"
+    ],
+    "nutrition": {
+      "kcal": 240,
+      "protein": "8g",
+      "fat": "6g",
+      "carbs": "40g"
+    },
+    "ingredients": [
+      {
+        "key": "curd",
+        "name": "Curd",
+        "qty": 1.5,
+        "unit": "cups",
+        "sprite": "curd",
+        "substitutes": []
+      },
+      {
+        "key": "mango",
+        "name": "Mango",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "lemon",
+        "substitutes": []
+      },
+      {
+        "key": "sugar",
+        "name": "Sugar",
+        "qty": 2,
+        "unit": "tbsp",
+        "sprite": "sugar",
+        "substitutes": []
+      },
+      {
+        "key": "cardamom",
+        "name": "Cardamom",
+        "qty": 1,
+        "unit": "pinch",
+        "sprite": "cardamom",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Blend mango pulp with curd until smooth.",
+        "timerSeconds": 60
+      },
+      {
+        "text": "Sweeten and add a pinch of cardamom.",
+        "timerSeconds": 30
+      },
+      {
+        "text": "Serve very cold.",
+        "timerSeconds": 0
+      }
+    ]
+  },
+  {
+    "id": "sweet-lassi",
+    "slug": "sweet-lassi",
+    "image": null,
+    "title": "Sweet Lassi",
+    "category": "Sweet & Drinks",
+    "cuisine": "Punjabi",
+    "source": "curated",
+    "description": "Whipped curd, sugar and a little froth on top.",
+    "cookTimeMinutes": 6,
+    "cookTimeLabel": "6 min",
+    "servings": 2,
+    "xp": 20,
+    "iconSprite": "curd",
+    "equipment": [
+      "no-cook"
+    ],
+    "nutrition": {
+      "kcal": 200,
+      "protein": "6g",
+      "fat": "5g",
+      "carbs": "32g"
+    },
+    "ingredients": [
+      {
+        "key": "curd",
+        "name": "Curd",
+        "qty": 2,
+        "unit": "cups",
+        "sprite": "curd",
+        "substitutes": []
+      },
+      {
+        "key": "sugar",
+        "name": "Sugar",
+        "qty": 2,
+        "unit": "tbsp",
+        "sprite": "sugar",
+        "substitutes": []
+      },
+      {
+        "key": "cardamom",
+        "name": "Cardamom",
+        "qty": 1,
+        "unit": "pinch",
+        "sprite": "cardamom",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Whisk curd until completely lump-free.",
+        "timerSeconds": 60
+      },
+      {
+        "text": "Stir in sugar and cardamom.",
+        "timerSeconds": 30
+      },
+      {
+        "text": "Pour over ice and top with froth.",
+        "timerSeconds": 0
+      }
+    ]
+  },
+  {
+    "id": "banana-milkshake",
+    "slug": "banana-milkshake",
+    "image": null,
+    "title": "Banana Milkshake",
+    "category": "Sweet & Drinks",
+    "cuisine": "Hostel",
+    "source": "curated",
+    "description": "Two ingredients, one blender, instant breakfast.",
+    "cookTimeMinutes": 6,
+    "cookTimeLabel": "6 min",
+    "servings": 1,
+    "xp": 20,
+    "iconSprite": "milk",
+    "equipment": [
+      "no-cook"
+    ],
+    "nutrition": {
+      "kcal": 220,
+      "protein": "8g",
+      "fat": "6g",
+      "carbs": "34g"
+    },
+    "ingredients": [
+      {
+        "key": "milk",
+        "name": "Milk",
+        "qty": 250,
+        "unit": "ml",
+        "sprite": "milk",
+        "substitutes": []
+      },
+      {
+        "key": "banana",
+        "name": "Banana",
+        "qty": 1,
+        "unit": "pcs",
+        "sprite": "lemon",
+        "substitutes": []
+      },
+      {
+        "key": "sugar",
+        "name": "Sugar",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "sugar",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Blend milk and banana until smooth.",
+        "timerSeconds": 60
+      },
+      {
+        "text": "Sweeten to taste.",
+        "timerSeconds": 15
+      },
+      {
+        "text": "Serve chilled.",
+        "timerSeconds": 0
+      }
+    ]
+  },
+  {
+    "id": "chocolate-milkshake",
+    "slug": "chocolate-milkshake",
+    "image": null,
+    "title": "Chocolate Milkshake",
+    "category": "Sweet & Drinks",
+    "cuisine": "Cafe",
+    "source": "curated",
+    "description": "Cocoa, milk and chocolate blitzed thick and cold.",
+    "cookTimeMinutes": 6,
+    "cookTimeLabel": "6 min",
+    "servings": 1,
+    "xp": 20,
+    "iconSprite": "milk",
+    "equipment": [
+      "no-cook"
+    ],
+    "nutrition": {
+      "kcal": 280,
+      "protein": "9g",
+      "fat": "10g",
+      "carbs": "38g"
+    },
+    "ingredients": [
+      {
+        "key": "milk",
+        "name": "Milk",
+        "qty": 250,
+        "unit": "ml",
+        "sprite": "milk",
+        "substitutes": []
+      },
+      {
+        "key": "cocoa",
+        "name": "Cocoa Powder",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "coffee",
+        "substitutes": []
+      },
+      {
+        "key": "sugar",
+        "name": "Sugar",
+        "qty": 2,
+        "unit": "tbsp",
+        "sprite": "sugar",
+        "substitutes": []
+      },
+      {
+        "key": "chocolate",
+        "name": "Chocolate",
+        "qty": 20,
+        "unit": "g",
+        "sprite": "coffee",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Blend milk, cocoa and sugar.",
+        "timerSeconds": 60
+      },
+      {
+        "text": "Add chocolate and blend until thick.",
+        "timerSeconds": 30
+      },
+      {
+        "text": "Pour into a tall glass.",
+        "timerSeconds": 0
+      }
+    ]
+  },
+  {
+    "id": "rice-kheer",
+    "slug": "rice-kheer",
+    "image": null,
+    "title": "Rice Kheer",
+    "category": "Sweet & Drinks",
+    "cuisine": "Indian",
+    "source": "curated",
+    "description": "Slow-simmered rice pudding with cardamom and cashew.",
+    "cookTimeMinutes": 30,
+    "cookTimeLabel": "30 min",
+    "servings": 3,
+    "xp": 45,
+    "iconSprite": "rice",
+    "equipment": [
+      "single-burner"
+    ],
+    "nutrition": {
+      "kcal": 320,
+      "protein": "9g",
+      "fat": "10g",
+      "carbs": "48g"
+    },
+    "ingredients": [
+      {
+        "key": "rice",
+        "name": "Rice",
+        "qty": 0.25,
+        "unit": "cups",
+        "sprite": "rice",
+        "substitutes": []
+      },
+      {
+        "key": "milk",
+        "name": "Milk",
+        "qty": 750,
+        "unit": "ml",
+        "sprite": "milk",
+        "substitutes": []
+      },
+      {
+        "key": "sugar",
+        "name": "Sugar",
+        "qty": 3,
+        "unit": "tbsp",
+        "sprite": "sugar",
+        "substitutes": []
+      },
+      {
+        "key": "cardamom",
+        "name": "Cardamom",
+        "qty": 1,
+        "unit": "pinch",
+        "sprite": "cardamom",
+        "substitutes": []
+      },
+      {
+        "key": "cashew",
+        "name": "Cashew",
+        "qty": 2,
+        "unit": "tbsp",
+        "sprite": "peanuts",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Bring milk to a boil, then add rinsed rice.",
+        "timerSeconds": 300
+      },
+      {
+        "text": "Simmer low, stirring often, until the rice breaks down.",
+        "timerSeconds": 1500
+      },
+      {
+        "text": "Sweeten, add cardamom and cashew, and serve warm.",
+        "timerSeconds": 120
+      }
+    ]
+  },
+  {
+    "id": "atta-halwa",
+    "slug": "atta-halwa",
+    "image": null,
+    "title": "Atta Halwa",
+    "category": "Sweet & Drinks",
+    "cuisine": "Punjabi",
+    "source": "curated",
+    "description": "Flour roasted in ghee until it smells like a wedding.",
+    "cookTimeMinutes": 20,
+    "cookTimeLabel": "20 min",
+    "servings": 2,
+    "xp": 35,
+    "iconSprite": "flour",
+    "equipment": [
+      "single-burner"
+    ],
+    "nutrition": {
+      "kcal": 360,
+      "protein": "5g",
+      "fat": "16g",
+      "carbs": "48g"
+    },
+    "ingredients": [
+      {
+        "key": "flour",
+        "name": "Flour",
+        "qty": 1,
+        "unit": "cups",
+        "sprite": "flour",
+        "substitutes": []
+      },
+      {
+        "key": "ghee",
+        "name": "Ghee",
+        "qty": 4,
+        "unit": "tbsp",
+        "sprite": "butter",
+        "substitutes": []
+      },
+      {
+        "key": "sugar",
+        "name": "Sugar",
+        "qty": 3,
+        "unit": "tbsp",
+        "sprite": "sugar",
+        "substitutes": []
+      },
+      {
+        "key": "cardamom",
+        "name": "Cardamom",
+        "qty": 1,
+        "unit": "pinch",
+        "sprite": "cardamom",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Roast the flour in ghee on low heat until deep brown.",
+        "timerSeconds": 900
+      },
+      {
+        "text": "Carefully pour in hot water and stir fast.",
+        "timerSeconds": 180
+      },
+      {
+        "text": "Add sugar and cardamom and cook until it pulls away.",
+        "timerSeconds": 300
+      }
+    ]
+  },
+  {
+    "id": "sabudana-kheer",
+    "slug": "sabudana-kheer",
+    "image": null,
+    "title": "Sabudana Kheer",
+    "category": "Sweet & Drinks",
+    "cuisine": "Indian",
+    "source": "curated",
+    "description": "Pearl sago simmered in sweet cardamom milk.",
+    "cookTimeMinutes": 25,
+    "cookTimeLabel": "25 min",
+    "servings": 2,
+    "xp": 40,
+    "iconSprite": "milk",
+    "equipment": [
+      "single-burner"
+    ],
+    "nutrition": {
+      "kcal": 300,
+      "protein": "7g",
+      "fat": "9g",
+      "carbs": "46g"
+    },
+    "ingredients": [
+      {
+        "key": "sabudana",
+        "name": "Sabudana",
+        "qty": 0.5,
+        "unit": "cups",
+        "sprite": "rice",
+        "substitutes": []
+      },
+      {
+        "key": "milk",
+        "name": "Milk",
+        "qty": 500,
+        "unit": "ml",
+        "sprite": "milk",
+        "substitutes": []
+      },
+      {
+        "key": "sugar",
+        "name": "Sugar",
+        "qty": 3,
+        "unit": "tbsp",
+        "sprite": "sugar",
+        "substitutes": []
+      },
+      {
+        "key": "cardamom",
+        "name": "Cardamom",
+        "qty": 1,
+        "unit": "pinch",
+        "sprite": "cardamom",
+        "substitutes": []
+      },
+      {
+        "key": "cashew",
+        "name": "Cashew",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "peanuts",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Soak the sabudana until the pearls turn translucent.",
+        "timerSeconds": 1800
+      },
+      {
+        "text": "Simmer the milk and add the drained sabudana.",
+        "timerSeconds": 900
+      },
+      {
+        "text": "Sweeten, add cardamom and cook until thick.",
+        "timerSeconds": 300
+      }
+    ]
+  },
+  {
+    "id": "lemonade",
+    "slug": "lemonade",
+    "image": null,
+    "title": "Mint Lemonade",
+    "category": "Sweet & Drinks",
+    "cuisine": "Street",
+    "source": "curated",
+    "description": "Sharp lemon, crushed mint and ice — no stove required.",
+    "cookTimeMinutes": 5,
+    "cookTimeLabel": "5 min",
+    "servings": 2,
+    "xp": 15,
+    "iconSprite": "lemon",
+    "equipment": [
+      "no-cook"
+    ],
+    "nutrition": {
+      "kcal": 90,
+      "protein": "0g",
+      "fat": "0g",
+      "carbs": "24g"
+    },
+    "ingredients": [
+      {
+        "key": "lemon",
+        "name": "Lemon",
+        "qty": 2,
+        "unit": "pcs",
+        "sprite": "lemon",
+        "substitutes": []
+      },
+      {
+        "key": "sugar",
+        "name": "Sugar",
+        "qty": 3,
+        "unit": "tbsp",
+        "sprite": "sugar",
+        "substitutes": []
+      },
+      {
+        "key": "mint",
+        "name": "Mint",
+        "qty": 2,
+        "unit": "tbsp",
+        "sprite": "cabbage",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Squeeze the lemons into a jug.",
+        "timerSeconds": 60
+      },
+      {
+        "text": "Muddle mint with sugar and a little water.",
+        "timerSeconds": 60
+      },
+      {
+        "text": "Top with cold water and ice.",
+        "timerSeconds": 0
+      }
+    ]
+  },
+  {
+    "id": "peanut-chikki",
+    "slug": "peanut-chikki",
+    "image": null,
+    "title": "Peanut Chikki",
+    "category": "Sweet & Drinks",
+    "cuisine": "Indian",
+    "source": "curated",
+    "description": "Brittle peanut and jaggery slabs that snap when you break them.",
+    "cookTimeMinutes": 20,
+    "cookTimeLabel": "20 min",
+    "servings": 3,
+    "xp": 35,
+    "iconSprite": "peanuts",
+    "equipment": [
+      "single-burner"
+    ],
+    "nutrition": {
+      "kcal": 280,
+      "protein": "9g",
+      "fat": "14g",
+      "carbs": "32g"
+    },
+    "ingredients": [
+      {
+        "key": "peanuts",
+        "name": "Peanuts",
+        "qty": 4,
+        "unit": "tbsp",
+        "sprite": "peanuts",
+        "substitutes": []
+      },
+      {
+        "key": "jaggery",
+        "name": "Jaggery",
+        "qty": 4,
+        "unit": "tbsp",
+        "sprite": "sugar",
+        "substitutes": []
+      },
+      {
+        "key": "ghee",
+        "name": "Ghee",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "butter",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Roast and rub the peanuts to remove their skins.",
+        "timerSeconds": 480
+      },
+      {
+        "text": "Melt jaggery until it bubbles and threads.",
+        "timerSeconds": 300
+      },
+      {
+        "text": "Stir in the peanuts, spread flat and cut while warm.",
+        "timerSeconds": 180
+      }
+    ]
+  },
+  {
+    "id": "hot-chocolate",
+    "slug": "hot-chocolate",
+    "image": null,
+    "title": "Hot Chocolate",
+    "category": "Sweet & Drinks",
+    "cuisine": "Cafe",
+    "source": "curated",
+    "description": "Cocoa and milk whisked into something deeply comforting.",
+    "cookTimeMinutes": 6,
+    "cookTimeLabel": "6 min",
+    "servings": 1,
+    "xp": 20,
+    "iconSprite": "milk",
+    "equipment": [
+      "kettle",
+      "single-burner"
+    ],
+    "nutrition": {
+      "kcal": 210,
+      "protein": "8g",
+      "fat": "8g",
+      "carbs": "26g"
+    },
+    "ingredients": [
+      {
+        "key": "milk",
+        "name": "Milk",
+        "qty": 250,
+        "unit": "ml",
+        "sprite": "milk",
+        "substitutes": []
+      },
+      {
+        "key": "cocoa",
+        "name": "Cocoa Powder",
+        "qty": 1,
+        "unit": "tbsp",
+        "sprite": "coffee",
+        "substitutes": []
+      },
+      {
+        "key": "sugar",
+        "name": "Sugar",
+        "qty": 2,
+        "unit": "tbsp",
+        "sprite": "sugar",
+        "substitutes": []
+      },
+      {
+        "key": "chocolate",
+        "name": "Chocolate",
+        "qty": 15,
+        "unit": "g",
+        "sprite": "coffee",
+        "substitutes": []
+      }
+    ],
+    "steps": [
+      {
+        "text": "Warm the milk without letting it boil.",
+        "timerSeconds": 180
+      },
+      {
+        "text": "Whisk in cocoa and sugar until glossy.",
+        "timerSeconds": 60
+      },
+      {
+        "text": "Stir in chocolate until melted.",
+        "timerSeconds": 60
+      }
+    ]
+  }
+]
