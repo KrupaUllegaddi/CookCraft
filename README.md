@@ -89,9 +89,30 @@ There are two routes:
 
 Chrome may offer **Install app** in the address bar or menu; it installs the same PWA as a standalone app.
 
-> The hosted PWA and the APK ship without a backend, so the chef answers from its offline recipe logic and photo scanning is unavailable. Set `VITE_API_BASE_URL` to a deployed API origin (and rebuild) to enable live Gemini replies and scanning inside the native app.
+> **Live AI is enabled.** The hosted site and APK call the Vercel API at `https://cookcraft-indol.vercel.app`, so chef replies and photo scanning use Gemini. If the API is unreachable or hits a free-tier limit, the chef falls back to its offline recipe logic instead of failing.
 >
-> For Google sign-in on the hosted site, add `krupaullegaddi.github.io` under **Firebase Console → Authentication → Settings → Authorized domains**. Email/password and guest mode work without it.
+> Google sign-in on `krupaullegaddi.github.io` is enabled, and Firestore is live with `firestore.rules` published for shared rooms.
+
+## Hosting the API
+
+The two serverless handlers in `api/` deploy to Vercel with `vercel.json`:
+
+```bash
+npm i -g vercel
+vercel link          # select the cookcraft project
+vercel env add GEMINI_API_KEY production
+vercel env add FIREBASE_PROJECT_ID production   # cookcraft-e27b8
+vercel env add ALLOWED_ORIGINS production       # https://krupaullegaddi.github.io
+vercel deploy --prod
+```
+
+Then set the GitHub Actions variable `VITE_API_BASE_URL` to the production URL so the Pages build and the APK embed it:
+
+```bash
+gh variable set VITE_API_BASE_URL --body "https://cookcraft-indol.vercel.app"
+```
+
+`FIREBASE_PROJECT_ID` is required at runtime; without it both endpoints reject every request as unauthorized. Vercel's free Hobby plan covers this workload.
 
 ## Environment variables
 
@@ -101,8 +122,9 @@ Copy `.env.example` to `.env` and fill in only what you need.
 | --- | --- | --- |
 | `GEMINI_API_KEY` | For AI features | Server-side Gemini key. Never prefix with `VITE_`. |
 | `GEMINI_MODEL` | No | Pin a model. Leave empty to use the built-in fallback chain. |
+| `FIREBASE_PROJECT_ID` | For AI features | Server-only project ID used to verify Firebase ID tokens (`cookcraft-e27b8`). |
 | `ALLOWED_ORIGINS` | No | Extra comma-separated CORS origins for the API routes. |
-| `VITE_API_BASE_URL` | No | Deployed API origin for native/APK builds. |
+| `VITE_API_BASE_URL` | For native builds | Deployed API origin embedded into the Pages build and APK. |
 | `VITE_FIREBASE_API_KEY` | For accounts | Firebase Web App config. |
 | `VITE_FIREBASE_AUTH_DOMAIN` | For accounts | Firebase Web App config. |
 | `VITE_FIREBASE_PROJECT_ID` | For accounts | Also used to verify ID tokens server-side. |
