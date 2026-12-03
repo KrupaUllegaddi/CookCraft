@@ -2,7 +2,10 @@
 
 A pixel-art kitchen companion for hostel and small-kitchen cooks. Track what is in your fridge, see what you can actually cook right now, and follow recipes in a step-by-step cook mode with animated pixel scenes.
 
-Built with React 19, Vite, Tailwind CSS 4 and Capacitor (Android), with optional Firebase auth/sync and a grounded Gemini chef assistant.
+Built with React 19, Vite, Tailwind CSS 4 and Capacitor (Android + iOS), with optional Firebase auth/sync and a grounded Gemini chef assistant.
+
+- **Use in a browser / install on iPhone:** https://krupaullegaddi.github.io/CookCraft/
+- **Download the Android APK:** [CookCraft-1.0.apk](https://github.com/KrupaUllegaddi/CookCraft/releases/download/v1.0.0/CookCraft-1.0.apk)
 
 ## Features
 
@@ -27,7 +30,7 @@ XP, cooked count and the zero-waste streak are stored locally on purpose and are
 | Build | Vite 8 |
 | Auth / sync | Firebase Auth + Cloud Firestore (optional) |
 | AI | Google Gemini via serverless endpoints |
-| Mobile | Capacitor 8 (Android) |
+| Mobile | Capacitor 8 (Android + iOS) |
 
 ## Quick start
 
@@ -70,7 +73,7 @@ The APK lands in `android/app/build/outputs/apk/debug/app-debug.apk`.
 
 There are two routes:
 
-1. **Install from Safari (no Mac needed)** — open the hosted site in Safari, tap **Share → Add to Home Screen**. The PWA uses the manifest, icons and service worker in `public/`, so it launches full-screen and works offline after the first load.
+1. **Install from Safari (no Mac needed)** — open https://krupaullegaddi.github.io/CookCraft/ in Safari, tap **Share → Add to Home Screen**. The PWA uses the manifest, icons and service worker in `public/`, so it launches full-screen and works offline after the first load.
 2. **Native iOS app (needs macOS)** — the `ios/` Capacitor project is ready. On a Mac with Xcode:
 
    ```bash
@@ -87,6 +90,8 @@ There are two routes:
 Chrome may offer **Install app** in the address bar or menu; it installs the same PWA as a standalone app.
 
 > The hosted PWA and the APK ship without a backend, so the chef answers from its offline recipe logic and photo scanning is unavailable. Set `VITE_API_BASE_URL` to a deployed API origin (and rebuild) to enable live Gemini replies and scanning inside the native app.
+>
+> For Google sign-in on the hosted site, add `krupaullegaddi.github.io` under **Firebase Console → Authentication → Settings → Authorized domains**. Email/password and guest mode work without it.
 
 ## Environment variables
 
