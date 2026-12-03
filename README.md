@@ -47,6 +47,47 @@ Open http://localhost:5173. The app runs fully offline with localStorage when no
 
 `vite.config.js` mounts `api/scan.js` and `api/chef-chat.js` as dev middleware, so `/api/*` works from the same Vite server. In production they become serverless functions (for example on Vercel).
 
+## Install on a phone
+
+### Android APK
+
+Download the latest APK from [GitHub Releases](https://github.com/KrupaUllegaddi/CookCraft/releases/latest), open it on the phone and allow installs from your browser/file manager when prompted. The APK is debug-signed, which is fine for personal use and testing but not for the Play Store.
+
+Build it yourself (Windows, Android Studio installed):
+
+```powershell
+npm run build
+npx cap sync android
+$env:JAVA_HOME="C:\Program Files\Android\Android Studio\jbr"
+$env:ANDROID_HOME="$env:LOCALAPPDATA\Android\Sdk"
+cd android
+.\gradlew.bat assembleDebug
+```
+
+The APK lands in `android/app/build/outputs/apk/debug/app-debug.apk`.
+
+### iPhone / iPad
+
+There are two routes:
+
+1. **Install from Safari (no Mac needed)** — open the hosted site in Safari, tap **Share → Add to Home Screen**. The PWA uses the manifest, icons and service worker in `public/`, so it launches full-screen and works offline after the first load.
+2. **Native iOS app (needs macOS)** — the `ios/` Capacitor project is ready. On a Mac with Xcode:
+
+   ```bash
+   npm install
+   npm run build
+   npx cap sync ios
+   npx cap open ios
+   ```
+
+   Select a team/signing certificate in Xcode, connect the iPhone, and run. Capacitor 8 uses Swift Package Manager, so no CocoaPods step is required.
+
+### Android browser
+
+Chrome may offer **Install app** in the address bar or menu; it installs the same PWA as a standalone app.
+
+> The hosted PWA and the APK ship without a backend, so the chef answers from its offline recipe logic and photo scanning is unavailable. Set `VITE_API_BASE_URL` to a deployed API origin (and rebuild) to enable live Gemini replies and scanning inside the native app.
+
 ## Environment variables
 
 Copy `.env.example` to `.env` and fill in only what you need.

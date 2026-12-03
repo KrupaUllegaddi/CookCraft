@@ -27,6 +27,8 @@ function cookcraftApiPlugin(mode) {
 }
 
 export default defineConfig(({ mode }) => ({
+  // GitHub Pages deploys under /CookCraft/; local dev, preview and the APK use /.
+  base: process.env.VITE_BASE_PATH || '/',
   plugins: [react(), tailwindcss(), cookcraftApiPlugin(mode)],
   server: {
     port: 5173,

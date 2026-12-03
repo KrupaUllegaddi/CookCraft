@@ -8,3 +8,6 @@ android/build
 android/local.properties
 .idea
 .DS_Store
+release
+*.apk
+*.aab
