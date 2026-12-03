@@ -15,7 +15,9 @@ export function RecipeDetailModal({
   recipe,
   matchInfo,
   isSaved,
+  isCustomized = false,
   onToggleSave,
+  onEditRecipe,
   onClose,
   onMarkCooked,
   onAddMissingToGrocery,
@@ -242,6 +244,11 @@ export function RecipeDetailModal({
               <span className="pixel-box-sm bg-[#A7D8FF] px-2.5 py-0.5 font-pixel-ui text-[11px] font-bold text-[#2C241E]">
                 {recipe.cuisine.toUpperCase()}
               </span>
+              {isCustomized ? (
+                <span className="pixel-box-sm bg-[#6BAF5D] px-2.5 py-0.5 font-pixel-ui text-[11px] font-bold text-[#F9FAFB]">
+                  MY VERSION
+                </span>
+              ) : null}
               {matchInfo?.usesExpiring ? (
                 <span className="pixel-box-sm bg-[#E4574F] px-2.5 py-0.5 font-pixel-ui text-[11px] font-bold text-[#F9FAFB]">
                   RESCUE QUEST +25 BONUS XP
@@ -484,6 +491,15 @@ export function RecipeDetailModal({
             >
               <PixelSprite name="heart" size={16} />
               <span>{isSaved ? 'SAVED' : 'SAVE RECIPE'}</span>
+            </button>
+
+            <button
+              type="button"
+              onClick={onEditRecipe}
+              className="pixel-btn bg-[#F5C443] px-4 py-2.5 font-pixel-ui text-xs font-bold text-[#2C241E]"
+            >
+              <PixelSprite name="doc" size={16} />
+              <span>{isCustomized ? 'EDIT MY VERSION' : 'CUSTOMIZE RECIPE'}</span>
             </button>
           </div>
 

@@ -15,6 +15,7 @@ import { ErrorBoundary } from './components/ErrorBoundary.jsx';
 import { AuthScreen } from './components/AuthScreen.jsx';
 import { AccountModal } from './components/AccountModal.jsx';
 import { ChefChat } from './components/ChefChat.jsx';
+import { RecipeEditModal } from './components/RecipeEditModal.jsx';
 import { PixelSprite } from './components/PixelSprite.jsx';
 import {
   EQUIPMENT_OPTIONS,
@@ -62,6 +63,30 @@ function writeStorage(key, value) {
     localStorage.setItem(key, JSON.stringify(value));
   } catch {
     // Ignore quota errors
+  }
+}
+
+function mergeCustomRecipes(localList, remoteList) {
+  const byId = new Map();
+  for (const recipe of Array.isArray(localList) ? localList : []) {
+    if (recipe?.id) byId.set(String(recipe.id), recipe);
+  }
+  for (const recipe of Array.isArray(remoteList) ? remoteList : []) {
+    if (!recipe?.id) continue;
+    const id = String(recipe.id);
+    const existing = byId.get(id);
+    if (!existing || (Number(recipe.updatedAt) || 0) >= (Number(existing.updatedAt) || 0)) {
+      byId.set(id, recipe);
+    }
+  }
+  return [...byId.values()];
+}
+
+function sameRecipeList(a, b) {
+  try {
+    return JSON.stringify(a) === JSON.stringify(b);
+  } catch {
+    return false;
   }
 }
 
@@ -130,8 +155,22 @@ export function App() {
     label: 'OFFLINE CACHE',
   });
 
-  // Curated Blinkit-style Indian & Hostel Recipe Catalog (17 dishes)
-  const [recipes] = useState(() => getCuratedRecipes());
+  // Curated catalog plus the cook's own saved versions (localStorage + Firestore).
+  const curatedRecipes = useMemo(() => getCuratedRecipes(), []);
+  const [customRecipes, setCustomRecipes] = useState(() => {
+    const stored = readStorage('cookcraft_customRecipes_v1', []);
+    return Array.isArray(stored) ? stored.filter((recipe) => recipe && recipe.id) : [];
+  });
+
+  const recipes = useMemo(() => {
+    const customById = new Map(customRecipes.map((recipe) => [String(recipe.id), recipe]));
+    const curatedIds = new Set(curatedRecipes.map((recipe) => String(recipe.id)));
+    const merged = curatedRecipes.map((recipe) => customById.get(String(recipe.id)) || recipe);
+    for (const recipe of customRecipes) {
+      if (!curatedIds.has(String(recipe.id))) merged.push(recipe);
+    }
+    return merged;
+  }, [curatedRecipes, customRecipes]);
 
   const [recipesTabOverride, setRecipesTabOverride] = useState({
     tab: 'All',
@@ -141,6 +180,7 @@ export function App() {
   const [sfxMuted, setSfxMuted] = useState(() => sfx.isMuted());
 
   const [selectedRecipe, setSelectedRecipe] = useState(null);
+  const [editingRecipe, setEditingRecipe] = useState(null);
   const [scannerOpen, setScannerOpen] = useState(false);
   const [kitchenSetupOpen, setKitchenSetupOpen] = useState(false);
   const [achievementsOpen, setAchievementsOpen] = useState(false);
@@ -191,6 +231,10 @@ export function App() {
   useEffect(() => {
     writeStorage('cookcraft_savedRecipeIds_v2', savedRecipeIds);
   }, [savedRecipeIds]);
+
+  useEffect(() => {
+    writeStorage('cookcraft_customRecipes_v1', customRecipes);
+  }, [customRecipes]);
 
   useEffect(() => {
     writeStorage('cookcraft_location_v2', locationId);
@@ -304,6 +348,12 @@ export function App() {
         if (typeof data.locationId === 'string') setLocationId(data.locationId);
         if (Array.isArray(data.selectedGear)) setSelectedGear(data.selectedGear);
         if (Array.isArray(data.savedRecipeIds)) setSavedRecipeIds(data.savedRecipeIds);
+        if (Array.isArray(data.customRecipes)) {
+          setCustomRecipes((prev) => {
+            const merged = mergeCustomRecipes(prev, data.customRecipes);
+            return sameRecipeList(prev, merged) ? prev : merged;
+          });
+        }
         if (typeof data.roomCode === 'string' && isValidRoomCodeFormat(data.roomCode)) {
           setRoomCode(data.roomCode);
         }
@@ -322,6 +372,7 @@ export function App() {
       locationId,
       selectedGear,
       savedRecipeIds,
+      customRecipes,
       roomCode,
     });
   }, [
@@ -330,6 +381,7 @@ export function App() {
     locationId,
     selectedGear,
     savedRecipeIds,
+    customRecipes,
     roomCode,
     profileReady,
   ]);
@@ -436,6 +488,7 @@ export function App() {
 
   const hasOpenModal = Boolean(
     selectedRecipe ||
+      editingRecipe ||
       scannerOpen ||
       kitchenSetupOpen ||
       achievementsOpen ||
@@ -444,6 +497,10 @@ export function App() {
   );
 
   const closeTopModal = useCallback(() => {
+    if (editingRecipe) {
+      setEditingRecipe(null);
+      return true;
+    }
     if (scannerOpen) {
       setScannerOpen(false);
       return true;
@@ -470,6 +527,7 @@ export function App() {
     }
     return false;
   }, [
+    editingRecipe,
     scannerOpen,
     selectedRecipe,
     kitchenSetupOpen,
@@ -898,6 +956,34 @@ export function App() {
     });
   };
 
+  const handleSaveCustomRecipe = (nextRecipe) => {
+    if (!nextRecipe?.id) return;
+    setCustomRecipes((prev) => {
+      const index = prev.findIndex((recipe) => String(recipe.id) === String(nextRecipe.id));
+      if (index >= 0) {
+        const next = [...prev];
+        next[index] = nextRecipe;
+        return next;
+      }
+      return [...prev, nextRecipe];
+    });
+    setSelectedRecipe(nextRecipe);
+    setEditingRecipe(null);
+    showToast('Saved your version', 'check');
+  };
+
+  const handleResetCustomRecipe = (recipeId) => {
+    setCustomRecipes((prev) =>
+      prev.filter((recipe) => String(recipe.id) !== String(recipeId))
+    );
+    const original = curatedRecipes.find(
+      (recipe) => String(recipe.id) === String(recipeId)
+    );
+    if (original) setSelectedRecipe(original);
+    setEditingRecipe(null);
+    showToast('Original recipe restored', 'check');
+  };
+
   const handleMarkCooked = (recipe, matchInfo) => {
     setFridge((prev) => deductIngredientsFromFridge(prev, recipe, currentUid));
     const bonus = matchInfo?.usesExpiring ? 25 : 0;
@@ -1053,11 +1139,26 @@ export function App() {
         recipe={selectedRecipe}
         matchInfo={selectedRecipeMatch}
         isSaved={selectedRecipe ? savedRecipeIds.includes(selectedRecipe.id) : false}
+        isCustomized={Boolean(selectedRecipe?.customized)}
         onToggleSave={handleToggleSaveRecipe}
+        onEditRecipe={() => setEditingRecipe(selectedRecipe)}
         onClose={() => setSelectedRecipe(null)}
         onMarkCooked={handleMarkCooked}
         onAddMissingToGrocery={handleAddMissingToGrocery}
         groceryKeysSet={groceryKeysSet}
+      />
+
+      <RecipeEditModal
+        recipe={editingRecipe}
+        isCustomized={Boolean(
+          editingRecipe?.customized ||
+            customRecipes.some(
+              (recipe) => String(recipe.id) === String(editingRecipe?.id)
+            )
+        )}
+        onSave={handleSaveCustomRecipe}
+        onReset={handleResetCustomRecipe}
+        onClose={() => setEditingRecipe(null)}
       />
 
       <ScanReceiptModal

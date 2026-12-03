@@ -9,8 +9,8 @@ const REQUEST_TIMEOUT_MS = 25 * 1000;
 
 const DEFAULT_FOLLOW_UPS = [
   'What can I cook now?',
-  'Something under 15 min',
   'Rescue my expiring food',
+  'How do I store leftovers?',
 ];
 
 function chefEndpoint() {
@@ -110,9 +110,72 @@ export function localChefReply({ message = '', fridge = [], gear = [], recipes =
   const matched = matchPool({ recipes, fridge, gear });
   const ready = [...matched].filter((match) => match.isReady).sort(byReadiness);
   const expiring = getExpiringItems(fridge, 48);
+  const trimmed = text.trim();
+  const fridgeNames = (Array.isArray(fridge) ? fridge : [])
+    .map((item) => item?.name)
+    .filter(Boolean)
+    .slice(0, 3);
+  const fridgeHint = expiring.length
+    ? ` Use ${expiring[0].name} soon.`
+    : fridgeNames.length
+      ? ` I can see ${fridgeNames.join(', ')} in your fridge.`
+      : '';
   const minutesMatch = text.match(/(\d{1,2})\s*(?:min|minute)/);
   const wantsRescue = /rescue|spoil|expir|waste|use up/.test(text);
   const wantsShopping = /missing|need|buy|shop|short of/.test(text);
+
+  // General chat gestures work even when the live endpoint is unavailable.
+  if (/^(hi|hello|hey|yo|namaste|good (morning|afternoon|evening))\b/.test(trimmed)) {
+    return {
+      reply: `Hi! Ask me what to cook, or any kitchen question.${fridgeHint}`,
+      recipeIds: [],
+      followUps: DEFAULT_FOLLOW_UPS,
+      mode: 'local',
+    };
+  }
+
+  if (/\b(thanks|thank you|thx)\b/.test(trimmed)) {
+    return {
+      reply: 'Anytime. Tell me what you are cooking next and I will help.',
+      recipeIds: [],
+      followUps: DEFAULT_FOLLOW_UPS,
+      mode: 'local',
+    };
+  }
+
+  if (/substitut|instead of|replace|swap/.test(trimmed)) {
+    return {
+      reply:
+        'Common swaps: curd for yogurt, butter for ghee, lemon for tamarind, and milk plus a little lemon for buttermilk. Tell me the dish and I will adapt it.',
+      recipeIds: [],
+      followUps: DEFAULT_FOLLOW_UPS,
+      mode: 'local',
+    };
+  }
+
+  if (/store|storage|keep fresh|fridge life|leftover|reheat|freeze/.test(trimmed)) {
+    return {
+      reply:
+        'Cool cooked food within 2 hours, refrigerate it in a sealed box for up to 3-4 days, and reheat once until steaming hot.',
+      recipeIds: [],
+      followUps: DEFAULT_FOLLOW_UPS,
+      mode: 'local',
+    };
+  }
+
+  const isGeneralQuestion =
+    /\b(how (do|to)|why|what is|difference between|technique|boil|steam|fry|bake|season|meal prep)\b/.test(
+      trimmed
+    ) && !/what can i (make|cook)|recipe|dish/.test(trimmed);
+
+  if (isGeneralQuestion) {
+    return {
+      reply: `I can help with technique, swaps and storage. Tell me the dish or ingredient and I will walk you through it.${fridgeHint}`,
+      recipeIds: [],
+      followUps: DEFAULT_FOLLOW_UPS,
+      mode: 'local',
+    };
+  }
 
   if (wantsRescue && expiring.length) {
     const rescue = matched
@@ -373,8 +436,15 @@ export async function askChef({
 
     // Safety net: a fridge is optional. If the model still refuses because the
     // fridge list is short, swap in the local chef, which always suggests a dish.
+    // Never override a grounded recommendation or a general kitchen answer.
     const liveReply = String(data.reply).slice(0, 420);
-    if (/(fridge is (currently )?empty|add (some )?ingredients|fridge first|nothing in your fridge)/i.test(liveReply)) {
+    const hasRecipeIds = Array.isArray(data.recipeIds) && data.recipeIds.length > 0;
+    if (
+      !hasRecipeIds &&
+      /(fridge is (currently )?empty|add (some )?ingredients|fridge first|nothing in your fridge)/i.test(
+        liveReply
+      )
+    ) {
       const local = localChefReply({ message, fridge, gear, recipes });
       return {
         reply: local.reply,

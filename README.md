@@ -14,7 +14,8 @@ Built with React 19, Vite, Tailwind CSS 4 and Capacitor (Android + iOS), with op
 - **Quantity-aware matching** — a recipe is "ready" only when you have enough of each ingredient, including unit conversion (g/kg, ml/cups, tsp/tbsp) and substitutes.
 - **Crafting table** — drop up to 9 ingredients onto the grid to see what they can become.
 - **Cook mode** — full-screen step-by-step instructions, per-step timers, and a small pixel animation chosen from the step's words (sizzling pan, boiling pot, milk filling a glass, stirring, chopping, baking, plating).
-- **Chef chat** — grounded assistant that recommends only real recipes from the catalog and returns tappable recipe cards. Works without a fridge list; never blocks on "your fridge is empty".
+- **Chef chat** — fridge-aware assistant that can also answer general kitchen questions (techniques, swaps, storage, food safety). Recommends only real recipes from the catalog for dish suggestions and returns tappable recipe cards.
+- **Custom recipes** — open any recipe, tap **CUSTOMIZE RECIPE**, adjust the name, servings, ingredients and steps, then **SAVE MY VERSION**. Saved versions stay on the device and sync to your account when `firestore.rules` is up to date; **RESTORE ORIGINAL** brings back the built-in recipe.
 - **Photo / receipt scan** — Gemini Vision extracts ingredients and estimated shelf life from a photo.
 - **Accounts** — email/password and Google sign-in, plus guest mode and a fully offline localStorage mode.
 - **Shared rooms** — optional Firestore room sync so roommates can share one fridge and grocery list.
@@ -139,7 +140,7 @@ Copy `.env.example` to `.env` and fill in only what you need.
 1. Create a Firebase project and add a Web App.
 2. Enable **Authentication → Email/Password** and **Google**.
 3. Create a **Cloud Firestore** database (keep the `(default)` database ID).
-4. Paste `firestore.rules` into **Firestore → Rules** and publish.
+4. Paste `firestore.rules` into **Firestore → Rules** and publish. The current rules allow the `customRecipes` field; republish if you published an older copy, otherwise custom versions stay local-only.
 5. Add `localhost` and your deployed domain under **Authentication → Settings → Authorized domains**.
 6. Put the web config values in `.env` and restart the dev server.
 

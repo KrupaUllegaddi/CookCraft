@@ -18,6 +18,7 @@ service cloud.firestore {
           'locationId',
           'selectedGear',
           'savedRecipeIds',
+          'customRecipes',
           'roomCode',
           'updatedAt'
         ])
@@ -25,7 +26,8 @@ service cloud.firestore {
         && (!('locationId' in data) || isStr(data.locationId, 32))
         && (!('roomCode' in data) || (isStr(data.roomCode, 17) && data.roomCode.matches('^ROOM-[A-Z0-9]{8,12}$')))
         && (!('selectedGear' in data) || (data.selectedGear is list && data.selectedGear.size() <= 10))
-        && (!('savedRecipeIds' in data) || (data.savedRecipeIds is list && data.savedRecipeIds.size() <= 100));
+        && (!('savedRecipeIds' in data) || (data.savedRecipeIds is list && data.savedRecipeIds.size() <= 100))
+        && (!('customRecipes' in data) || (data.customRecipes is list && data.customRecipes.size() <= 30));
     }
 
     function isValidRoom(code, data) {

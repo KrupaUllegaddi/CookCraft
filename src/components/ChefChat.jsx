@@ -191,7 +191,7 @@ export function ChefChat({
                 }`}
                 aria-hidden="true"
               />
-              {note ? 'OFFLINE CHEF' : 'FRIDGE-AWARE ASSISTANT'}
+              {note ? 'OFFLINE CHEF' : 'FRIDGE-AWARE CHEF'}
             </p>
           </div>
           <button
@@ -300,7 +300,7 @@ export function ChefChat({
               value={input}
               onChange={(event) => setInput(event.target.value)}
               maxLength={400}
-              placeholder="Ask the chef…"
+              placeholder="Ask about your fridge or cooking…"
               aria-label="Message the chef"
               className="min-w-0 flex-1 rounded-lg border-2 border-[#2C241E] bg-[#FFFDF7] px-2.5 py-2 font-pixel-ui text-[11px] font-bold text-[#2C241E] placeholder-[#8A7A66] outline-none focus:border-[#6BAF5D] dark:border-[#463B32] dark:bg-[#1B1917] dark:text-[#F5E6D3] dark:placeholder-[#8C8073]"
             />

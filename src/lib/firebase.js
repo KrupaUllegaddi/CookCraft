@@ -329,25 +329,97 @@ export function subscribeUserProfile(uid, { onRemoteProfile }) {
   );
 }
 
+function sanitizeCustomRecipes(raw = []) {
+  if (!Array.isArray(raw)) return [];
+  return raw
+    .slice(0, 30)
+    .map((recipe) => {
+      if (!recipe || typeof recipe.id !== 'string' || !recipe.id.trim()) return null;
+      const title = String(recipe.title || '').trim().slice(0, 80);
+      if (!title) return null;
+      const minutes = Math.max(1, Math.min(240, Number(recipe.cookTimeMinutes) || 15));
+      const ingredients = (Array.isArray(recipe.ingredients) ? recipe.ingredients.slice(0, 20) : [])
+        .map((ing) => ({
+          key: String(ing?.key || 'ingredient').slice(0, 40),
+          name: String(ing?.name || '').slice(0, 50),
+          qty: Math.max(0.1, Math.min(10000, Number(ing?.qty) || 1)),
+          unit: String(ing?.unit || 'pcs').slice(0, 12),
+          sprite: String(ing?.sprite || 'dish').slice(0, 30),
+        }))
+        .filter((ing) => ing.name);
+      const steps = (Array.isArray(recipe.steps) ? recipe.steps.slice(0, 20) : [])
+        .map((step) => ({
+          text: String(typeof step === 'string' ? step : step?.text || '').slice(0, 400),
+          timerSeconds: Math.max(0, Math.min(3600, Math.round(Number(step?.timerSeconds) || 0))),
+        }))
+        .filter((step) => step.text);
+      if (!ingredients.length || !steps.length) return null;
+      return {
+        id: recipe.id.trim().slice(0, 80),
+        title,
+        description: String(recipe.description || '').slice(0, 300),
+        category: String(recipe.category || 'Custom').slice(0, 32),
+        cuisine: String(recipe.cuisine || 'My Kitchen').slice(0, 40),
+        source: 'custom',
+        customized: true,
+        updatedAt: Number(recipe.updatedAt) || Date.now(),
+        cookTimeMinutes: minutes,
+        cookTimeLabel: `${minutes} min`,
+        servings: Math.max(1, Math.min(12, Number(recipe.servings) || 2)),
+        xp: Math.max(0, Math.min(500, Number(recipe.xp) || 10)),
+        iconSprite: String(recipe.iconSprite || 'dish').slice(0, 30),
+        equipment: Array.isArray(recipe.equipment)
+          ? recipe.equipment.slice(0, 6).map((eq) => String(eq).slice(0, 30))
+          : [],
+        nutrition: {
+          kcal: Math.max(0, Math.min(5000, Number(recipe.nutrition?.kcal) || 0)),
+          protein: String(recipe.nutrition?.protein || '0g').slice(0, 12),
+          fat: String(recipe.nutrition?.fat || '0g').slice(0, 12),
+          carbs: String(recipe.nutrition?.carbs || '0g').slice(0, 12),
+        },
+        ingredients,
+        steps,
+      };
+    })
+    .filter(Boolean);
+}
+
 export async function pushUserProfile(uid, profileData) {
   const { db } = getFirebaseServices();
   if (!db || !uid || uid.startsWith('local-')) return false;
+  const safePayload = {
+    displayName: String(profileData?.displayName || 'You').slice(0, 32),
+    locationId: String(profileData?.locationId || 'hostel').slice(0, 32),
+    selectedGear: Array.isArray(profileData?.selectedGear)
+      ? profileData.selectedGear.slice(0, 10)
+      : [],
+    savedRecipeIds: Array.isArray(profileData?.savedRecipeIds)
+      ? profileData.savedRecipeIds.slice(0, 100)
+      : [],
+    roomCode: normalizeRoomCode(profileData?.roomCode),
+    updatedAt: serverTimestamp(),
+  };
+
+  const customRecipes = sanitizeCustomRecipes(profileData?.customRecipes);
+  if (customRecipes.length) safePayload.customRecipes = customRecipes;
+
   try {
-    const safePayload = {
-      displayName: String(profileData?.displayName || 'You').slice(0, 32),
-      locationId: String(profileData?.locationId || 'hostel').slice(0, 32),
-      selectedGear: Array.isArray(profileData?.selectedGear)
-        ? profileData.selectedGear.slice(0, 10)
-        : [],
-      savedRecipeIds: Array.isArray(profileData?.savedRecipeIds)
-        ? profileData.savedRecipeIds.slice(0, 100)
-        : [],
-      roomCode: normalizeRoomCode(profileData?.roomCode),
-      updatedAt: serverTimestamp(),
-    };
     await setDoc(doc(db, 'users', uid), safePayload, { merge: true });
     return true;
-  } catch {
+  } catch (err) {
+    // Older published rules don't list customRecipes. Keep profile sync alive by
+    // retrying without it; the custom versions still persist in localStorage.
+    const denied =
+      err?.code === 'permission-denied' || /insufficient permissions/i.test(String(err?.message || ''));
+    if (denied && safePayload.customRecipes) {
+      delete safePayload.customRecipes;
+      try {
+        await setDoc(doc(db, 'users', uid), safePayload, { merge: true });
+        return true;
+      } catch {
+        return false;
+      }
+    }
     return false;
   }
 }
