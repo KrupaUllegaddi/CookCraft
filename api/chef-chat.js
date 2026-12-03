@@ -27,6 +27,7 @@ const DEFAULT_ALLOWED_ORIGINS = [
   'capacitor://localhost',
   'https://localhost',
   'http://localhost',
+  'https://krupaullegaddi.github.io',
 ];
 
 const GOOGLE_CERTS_URL =
