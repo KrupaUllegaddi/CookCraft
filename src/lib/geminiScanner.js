@@ -74,17 +74,29 @@ export async function scanIngredientsWithGemini({ imageBase64, mimeType = 'image
   }
 
   try {
-    const idToken = await getFirebaseIdToken();
-    const headers = { 'Content-Type': 'application/json' };
-    if (idToken) {
-      headers.Authorization = `Bearer ${idToken}`;
-    }
+    let idToken = await getFirebaseIdToken();
+    const postScan = (token) => {
+      const headers = { 'Content-Type': 'application/json' };
+      if (token) {
+        headers.Authorization = `Bearer ${token}`;
+      }
+      return fetch(getScanEndpoint(), {
+        method: 'POST',
+        headers,
+        body: JSON.stringify({ imageBase64: cleanBase64, mimeType: normalizedMime }),
+      });
+    };
 
-    const res = await fetch(getScanEndpoint(), {
-      method: 'POST',
-      headers,
-      body: JSON.stringify({ imageBase64: cleanBase64, mimeType: normalizedMime }),
-    });
+    let res = await postScan(idToken);
+
+    // A cached/expired token can come back 401 — force one refresh, then retry.
+    if (res.status === 401) {
+      const freshToken = await getFirebaseIdToken(true);
+      if (freshToken && freshToken !== idToken) {
+        idToken = freshToken;
+        res = await postScan(freshToken);
+      }
+    }
 
     const data = await res.json().catch(() => ({}));
 
@@ -92,7 +104,8 @@ export async function scanIngredientsWithGemini({ imageBase64, mimeType = 'image
       return {
         ok: false,
         errorCode: 'UNAUTHORIZED',
-        message: data?.message || 'Sign in with Firebase Auth to scan photos, or add items manually.',
+        message:
+          data?.message || 'Scanning could not authenticate. Sign in from the account menu and try again.',
         items: [],
       };
     }

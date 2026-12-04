@@ -7,6 +7,7 @@ const ALLOWED_MIME_TYPES = new Set(['image/jpeg', 'image/png', 'image/webp']);
 const MAX_BASE64_CHARS = 4 * 1024 * 1024; // ~4MB base64 payload cap
 const MAX_BODY_BYTES = Math.ceil(MAX_BASE64_CHARS * 1.1) + 16384;
 const RATE_LIMIT_MAX = 20;
+const GUEST_RATE_LIMIT_MAX = 8;
 const RATE_LIMIT_WINDOW_MS = 60 * 60 * 1000; // 1 hour
 
 const DEFAULT_ALLOWED_ORIGINS = [
@@ -182,28 +183,37 @@ async function verifyFirebaseIdToken(authHeader, projectId) {
   }
 }
 
-function checkRateLimit(uid) {
+function getClientIp(req) {
+  const forwarded = req.headers?.['x-forwarded-for'];
+  if (typeof forwarded === 'string' && forwarded.trim()) {
+    return forwarded.split(',')[0].trim();
+  }
+  const realIp = req.headers?.['x-real-ip'];
+  return typeof realIp === 'string' ? realIp.trim() : '';
+}
+
+function checkRateLimit(key, max = RATE_LIMIT_MAX) {
   const now = Date.now();
   const cutoff = now - RATE_LIMIT_WINDOW_MS;
 
   if (uidRateBuckets.size > 5000) {
-    for (const [key, stamps] of uidRateBuckets.entries()) {
+    for (const [bucketKey, stamps] of uidRateBuckets.entries()) {
       const recent = stamps.filter((t) => t > cutoff);
-      if (recent.length === 0) uidRateBuckets.delete(key);
-      else uidRateBuckets.set(key, recent);
+      if (recent.length === 0) uidRateBuckets.delete(bucketKey);
+      else uidRateBuckets.set(bucketKey, recent);
     }
   }
 
-  const existing = (uidRateBuckets.get(uid) || []).filter((t) => t > cutoff);
-  if (existing.length >= RATE_LIMIT_MAX) {
+  const existing = (uidRateBuckets.get(key) || []).filter((t) => t > cutoff);
+  if (existing.length >= max) {
     const oldest = existing[0];
     const retryAfterSec = Math.max(1, Math.ceil((oldest + RATE_LIMIT_WINDOW_MS - now) / 1000));
-    uidRateBuckets.set(uid, existing);
+    uidRateBuckets.set(key, existing);
     return { allowed: false, retryAfterSec };
   }
 
   existing.push(now);
-  uidRateBuckets.set(uid, existing);
+  uidRateBuckets.set(key, existing);
   return { allowed: true, retryAfterSec: 0 };
 }
 
@@ -410,23 +420,29 @@ export default async function handler(req, res, envOverrides = null) {
 
   const projectId = envObj.FIREBASE_PROJECT_ID || envObj.VITE_FIREBASE_PROJECT_ID || '';
   const authResult = await verifyFirebaseIdToken(req.headers?.authorization, projectId);
-  if (!authResult.ok) {
+  const isAuthed = authResult.ok;
+  const guestIp = isAuthed ? '' : getClientIp(req);
+  const rateKey = isAuthed ? authResult.uid : guestIp ? `guest:${guestIp}` : '';
+
+  if (!rateKey) {
     sendJson(res, 401, {
       ok: false,
       errorCode: 'UNAUTHORIZED',
-      message: 'Valid Firebase authentication token required to scan ingredients.',
+      message: 'Scanning is unavailable right now. Sign in or try again later.',
       items: [],
     });
     return;
   }
 
-  const rate = checkRateLimit(authResult.uid);
+  const rate = checkRateLimit(rateKey, isAuthed ? RATE_LIMIT_MAX : GUEST_RATE_LIMIT_MAX);
   if (!rate.allowed) {
     res.setHeader('Retry-After', String(rate.retryAfterSec));
     sendJson(res, 429, {
       ok: false,
       errorCode: 'RATE_LIMITED',
-      message: 'Hourly scan limit reached (20/hour). Try again later.',
+      message: isAuthed
+        ? 'Hourly scan limit reached (20/hour). Try again later.'
+        : `Guest scan limit reached (${GUEST_RATE_LIMIT_MAX}/hour). Sign in for 20 scans per hour.`,
       items: [],
     });
     return;

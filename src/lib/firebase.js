@@ -113,15 +113,15 @@ export function getOrCreateLocalUid() {
   }
 }
 
-export async function getFirebaseIdToken() {
+export async function getFirebaseIdToken(forceRefresh = false) {
   const { auth } = getFirebaseServices();
   if (!auth) return null;
   try {
     if (auth.currentUser) {
-      return await auth.currentUser.getIdToken();
+      return await auth.currentUser.getIdToken(forceRefresh);
     }
     const cred = await signInAnonymously(auth);
-    return (await cred?.user?.getIdToken?.()) || null;
+    return (await cred?.user?.getIdToken?.(forceRefresh)) || null;
   } catch {
     return null;
   }
