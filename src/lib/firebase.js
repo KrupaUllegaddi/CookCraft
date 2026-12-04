@@ -401,7 +401,7 @@ export async function pushUserProfile(uid, profileData) {
   };
 
   const customRecipes = sanitizeCustomRecipes(profileData?.customRecipes);
-  if (customRecipes.length) safePayload.customRecipes = customRecipes;
+  safePayload.customRecipes = customRecipes;
 
   try {
     await setDoc(doc(db, 'users', uid), safePayload, { merge: true });
