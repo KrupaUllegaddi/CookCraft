@@ -4,6 +4,7 @@ import { Camera, CameraResultType, CameraSource } from '@capacitor/camera';
 import { PixelSprite } from './PixelSprite.jsx';
 import { CATEGORIES, resolveIngredientMeta } from '../data/catalog.js';
 import { scanIngredientsWithGemini } from '../lib/geminiScanner.js';
+import { prepareImageForScan } from '../lib/imageCompress.js';
 import { sfx } from '../lib/soundFX.js';
 
 export function ScanReceiptModal({ isOpen, onClose, onAddScannedItems, ownerLabel }) {
@@ -18,9 +19,6 @@ export function ScanReceiptModal({ isOpen, onClose, onAddScannedItems, ownerLabe
   if (!isOpen) return null;
 
   const runGeminiScan = async (imageBase64, mimeType = 'image/jpeg') => {
-    sfx.scanBeam();
-    setScanning(true);
-    setScanError(false);
     setStatusNote('Analyzing with Gemini 2.5 Flash...');
 
     const res = await scanIngredientsWithGemini({ imageBase64, mimeType });
@@ -43,21 +41,39 @@ export function ScanReceiptModal({ isOpen, onClose, onAddScannedItems, ownerLabe
     );
   };
 
+  const scanPhoto = async (source, mimeType = 'image/jpeg') => {
+    sfx.scanBeam();
+    setScanning(true);
+    setScanError(false);
+    setStatusNote('Optimizing photo...');
+
+    try {
+      const prepared = await prepareImageForScan(source, mimeType);
+      setPreviewUrl(prepared.dataUrl);
+      await runGeminiScan(prepared.dataUrl, prepared.mimeType);
+    } catch (err) {
+      setScanning(false);
+      setScanError(true);
+      setDetectedItems([]);
+      setStatusNote(err?.message || 'Could not read that photo. Try another one.');
+    }
+  };
+
   const handleTriggerCamera = async () => {
     if (Capacitor.isNativePlatform()) {
       try {
         const photo = await Camera.getPhoto({
-          quality: 85,
+          quality: 80,
+          width: 1600,
           allowEditing: false,
           resultType: CameraResultType.Base64,
           source: CameraSource.Prompt,
         });
         if (photo?.base64String) {
+          // Native captures come back as JPEG unless explicitly PNG/WebP.
           const fmt = String(photo.format || 'jpeg').toLowerCase();
-          const mimeType = `image/${fmt === 'jpg' ? 'jpeg' : fmt}`;
-          const dataUrl = `data:${mimeType};base64,${photo.base64String}`;
-          setPreviewUrl(dataUrl);
-          await runGeminiScan(dataUrl, mimeType);
+          const mimeType = fmt === 'png' ? 'image/png' : fmt === 'webp' ? 'image/webp' : 'image/jpeg';
+          await scanPhoto(`data:${mimeType};base64,${photo.base64String}`, mimeType);
           return;
         }
       } catch (err) {
@@ -71,13 +87,8 @@ export function ScanReceiptModal({ isOpen, onClose, onAddScannedItems, ownerLabe
   const handleFileChange = (e) => {
     const file = e.target.files?.[0];
     if (!file) return;
-    const reader = new FileReader();
-    reader.onload = () => {
-      const dataUrl = String(reader.result || '');
-      setPreviewUrl(dataUrl);
-      runGeminiScan(dataUrl, file.type || 'image/jpeg');
-    };
-    reader.readAsDataURL(file);
+    scanPhoto(file, file.type || 'image/jpeg');
+    e.target.value = '';
   };
 
   const updateChip = (localId, patch) => {
