@@ -189,7 +189,10 @@ function getClientIp(req) {
     return forwarded.split(',')[0].trim();
   }
   const realIp = req.headers?.['x-real-ip'];
-  return typeof realIp === 'string' ? realIp.trim() : '';
+  if (typeof realIp === 'string' && realIp.trim()) return realIp.trim();
+  // Local dev (Vite middleware) has no proxy headers — fall back to the socket.
+  const socketIp = req.socket?.remoteAddress;
+  return typeof socketIp === 'string' ? socketIp.trim() : '';
 }
 
 function checkRateLimit(key, max = RATE_LIMIT_MAX) {

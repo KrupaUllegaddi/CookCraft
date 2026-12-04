@@ -1,4 +1,4 @@
-import React, { useRef, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { Capacitor } from '@capacitor/core';
 import { Camera, CameraResultType, CameraSource } from '@capacitor/camera';
 import { PixelSprite } from './PixelSprite.jsx';
@@ -15,6 +15,75 @@ export function ScanReceiptModal({ isOpen, onClose, onAddScannedItems, ownerLabe
   const [scanError, setScanError] = useState(false);
   const [detectedItems, setDetectedItems] = useState([]);
   const [customChipName, setCustomChipName] = useState('');
+  const [cameraOpen, setCameraOpen] = useState(false);
+  const [cameraError, setCameraError] = useState('');
+  const videoRef = useRef(null);
+  const streamRef = useRef(null);
+
+  // Stop the webcam whenever the scanner closes.
+  useEffect(() => {
+    if (!isOpen) setCameraOpen(false);
+  }, [isOpen]);
+
+  // Live webcam preview for laptops/desktops (and browsers without the native plugin).
+  useEffect(() => {
+    if (!cameraOpen) return undefined;
+
+    if (!navigator.mediaDevices?.getUserMedia) {
+      setCameraOpen(false);
+      setScanError(true);
+      setStatusNote('This browser cannot open a camera. Use UPLOAD PHOTO instead.');
+      return undefined;
+    }
+
+    let cancelled = false;
+    let stream = null;
+
+    (async () => {
+      try {
+        stream = await navigator.mediaDevices.getUserMedia({
+          video: {
+            facingMode: { ideal: 'environment' },
+            width: { ideal: 1920 },
+            height: { ideal: 1080 },
+          },
+          audio: false,
+        });
+        if (cancelled) {
+          stream.getTracks().forEach((track) => track.stop());
+          return;
+        }
+        streamRef.current = stream;
+        if (videoRef.current) {
+          videoRef.current.srcObject = stream;
+          await videoRef.current.play().catch(() => {});
+        }
+      } catch (err) {
+        if (cancelled) return;
+        const name = String(err?.name || '');
+        setCameraError(
+          name === 'NotAllowedError'
+            ? 'Camera permission is blocked. Allow it from the address-bar camera icon, or use UPLOAD PHOTO.'
+            : name === 'NotFoundError'
+              ? 'No camera found on this device. Use UPLOAD PHOTO instead.'
+              : name === 'NotReadableError'
+                ? 'The camera is busy in another app. Close it and try again, or use UPLOAD PHOTO.'
+                : 'Could not open the camera. Use UPLOAD PHOTO instead.'
+        );
+        setScanError(true);
+      }
+    })();
+
+    return () => {
+      cancelled = true;
+      stream?.getTracks?.().forEach((track) => track.stop());
+      if (streamRef.current) {
+        streamRef.current.getTracks().forEach((track) => track.stop());
+        streamRef.current = null;
+      }
+      if (videoRef.current) videoRef.current.srcObject = null;
+    };
+  }, [cameraOpen]);
 
   if (!isOpen) return null;
 
@@ -59,6 +128,35 @@ export function ScanReceiptModal({ isOpen, onClose, onAddScannedItems, ownerLabe
     }
   };
 
+  const openLiveCamera = () => {
+    setScanError(false);
+    setCameraError('');
+    setStatusNote('');
+    setCameraOpen(true);
+  };
+
+  const capturePhoto = async () => {
+    const video = videoRef.current;
+    if (!video || !video.videoWidth || !video.videoHeight) {
+      setCameraError('Camera is still starting. Wait a second and try again.');
+      return;
+    }
+
+    const canvas = document.createElement('canvas');
+    canvas.width = video.videoWidth;
+    canvas.height = video.videoHeight;
+    const ctx = canvas.getContext('2d');
+    if (!ctx) {
+      setCameraError('Could not capture a frame. Use UPLOAD PHOTO instead.');
+      return;
+    }
+    ctx.drawImage(video, 0, 0, canvas.width, canvas.height);
+    const dataUrl = canvas.toDataURL('image/jpeg', 0.9);
+
+    setCameraOpen(false);
+    await scanPhoto(dataUrl, 'image/jpeg');
+  };
+
   const handleTriggerCamera = async () => {
     if (Capacitor.isNativePlatform()) {
       try {
@@ -80,8 +178,11 @@ export function ScanReceiptModal({ isOpen, onClose, onAddScannedItems, ownerLabe
         const msg = String(err?.message || '').toLowerCase();
         if (msg.includes('cancel')) return;
       }
+      fileInputRef.current?.click();
+      return;
     }
-    fileInputRef.current?.click();
+
+    openLiveCamera();
   };
 
   const handleFileChange = (e) => {
@@ -183,16 +284,34 @@ export function ScanReceiptModal({ isOpen, onClose, onAddScannedItems, ownerLabe
 
         {/* Camera / Upload Viewport */}
         <div className="pixel-box relative mt-4 overflow-hidden bg-[#1D2832] p-4 text-[#F9FAFB]">
-          {(scanning || previewUrl || detectedItems.length === 0) && (
+          {(scanning || previewUrl || cameraOpen || detectedItems.length === 0) && (
             <div className="pixel-scan-beam" aria-hidden="true" />
           )}
 
           <div className="relative z-10 flex flex-col items-center justify-center gap-4 py-3 text-center">
-            {previewUrl ? (
+            {cameraOpen ? (
+              <div className="w-full max-w-xl">
+                <video
+                  ref={videoRef}
+                  autoPlay
+                  playsInline
+                  muted
+                  aria-label="Live camera preview"
+                  className="mx-auto max-h-[45vh] w-full rounded-lg border-2 border-[#6BAF5D] bg-black object-contain"
+                />
+                {cameraError ? (
+                  <p className="mt-2 text-xs font-bold text-[#FFD37A]">{cameraError}</p>
+                ) : (
+                  <p className="mt-2 font-pixel-ui text-[10px] text-[#9AE087]">
+                    POINT AT YOUR FRIDGE OR A RECEIPT
+                  </p>
+                )}
+              </div>
+            ) : previewUrl ? (
               <img
                 src={previewUrl}
                 alt="Scanned fridge or receipt"
-                className="max-h-52 rounded-lg border-2 border-[#6BAF5D] object-contain"
+                className="max-h-[45vh] rounded-lg border-2 border-[#6BAF5D] object-contain"
               />
             ) : (
               <div className="flex flex-col items-center gap-2 py-4">
@@ -212,15 +331,48 @@ export function ScanReceiptModal({ isOpen, onClose, onAddScannedItems, ownerLabe
               className="hidden"
             />
 
-            <button
-              type="button"
-              disabled={scanning}
-              onClick={handleTriggerCamera}
-              className="pixel-btn bg-[#6BAF5D] px-5 py-2.5 font-pixel-ui text-xs font-bold text-[#F9FAFB]"
-            >
-              <PixelSprite name="camera" size={16} />
-              <span>{scanning ? 'SCANNING...' : 'OPEN CAMERA / UPLOAD PHOTO'}</span>
-            </button>
+            {cameraOpen ? (
+              <div className="flex flex-wrap items-center justify-center gap-2">
+                <button
+                  type="button"
+                  onClick={capturePhoto}
+                  disabled={Boolean(cameraError)}
+                  className="pixel-btn bg-[#6BAF5D] px-5 py-2.5 font-pixel-ui text-xs font-bold text-[#F9FAFB] disabled:opacity-60"
+                >
+                  <PixelSprite name="camera" size={16} />
+                  <span>TAKE PHOTO</span>
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setCameraOpen(false)}
+                  className="pixel-btn bg-[#A7D8FF] px-5 py-2.5 font-pixel-ui text-xs font-bold text-[#2C241E]"
+                >
+                  <PixelSprite name="close" size={16} />
+                  <span>CANCEL</span>
+                </button>
+              </div>
+            ) : (
+              <div className="flex flex-wrap items-center justify-center gap-2">
+                <button
+                  type="button"
+                  disabled={scanning}
+                  onClick={handleTriggerCamera}
+                  className="pixel-btn bg-[#6BAF5D] px-5 py-2.5 font-pixel-ui text-xs font-bold text-[#F9FAFB]"
+                >
+                  <PixelSprite name="camera" size={16} />
+                  <span>{scanning ? 'SCANNING...' : 'USE CAMERA'}</span>
+                </button>
+                <button
+                  type="button"
+                  disabled={scanning}
+                  onClick={() => fileInputRef.current?.click()}
+                  className="pixel-btn bg-[#A7D8FF] px-5 py-2.5 font-pixel-ui text-xs font-bold text-[#2C241E]"
+                >
+                  <PixelSprite name="doc" size={16} />
+                  <span>UPLOAD PHOTO</span>
+                </button>
+              </div>
+            )}
           </div>
         </div>
 

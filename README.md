@@ -16,7 +16,7 @@ Built with React 19, Vite, Tailwind CSS 4 and Capacitor (Android + iOS), with op
 - **Cook mode** — full-screen step-by-step instructions, per-step timers, and a small pixel animation chosen from the step's words (sizzling pan, boiling pot, milk filling a glass, stirring, chopping, baking, plating).
 - **Chef chat** — fridge-aware assistant that can also answer general kitchen questions (techniques, swaps, storage, food safety). Recommends only real recipes from the catalog for dish suggestions and returns tappable recipe cards.
 - **Custom recipes** — open any recipe, tap **CUSTOMIZE RECIPE**, adjust the name, servings, ingredients and steps, then **SAVE MY VERSION**. Saved versions stay on the device and sync to your account when `firestore.rules` is up to date; **RESTORE ORIGINAL** brings back the built-in recipe.
-- **Photo / receipt scan** — Gemini Vision extracts ingredients and estimated shelf life from a photo.
+- **Photo / receipt scan** — use the device camera or a laptop webcam, or upload a picture; Gemini Vision extracts ingredients and estimated shelf life.
 - **Accounts** — email/password and Google sign-in, plus guest mode and a fully offline localStorage mode.
 - **Shared rooms** — optional Firestore room sync so roommates can share one fridge and grocery list.
 - **8-bit presentation** — pixel borders, sprite icons, Press Start 2P / Silkscreen fonts, sound effects, XP, streaks and achievements.
@@ -151,7 +151,7 @@ Without these values the app silently falls back to local-only mode.
 Both routes verify a Firebase ID token, enforce per-user hourly limits, validate payload sizes and keep the Gemini key on the server.
 
 - `POST /api/chef-chat` — accepts the user message, up to 6 history turns, the fridge snapshot and a shortlist of candidate recipes. The model may only return recipe IDs from that shortlist; anything else is filtered out. Falls back to a deterministic local chef if the service is unavailable.
-- `POST /api/scan` — accepts a base64 JPEG/PNG/WebP (max ~4 MB) and returns ingredients with quantity, unit, category and estimated days to expire.
+- `POST /api/scan` — accepts a base64 JPEG/PNG/WebP (max ~4 MB) and returns ingredients with quantity, unit, category and estimated days to expire. Signed-in users get 20 scans/hour; guests get 8/hour per IP.
 
 Model IDs are resolved through `api/_gemini.js`, which walks a list of current Gemini models so retired IDs and `503` demand spikes do not take the feature offline.
 
